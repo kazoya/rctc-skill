@@ -1,7 +1,6 @@
 # Master Skills Factory — Phase 2 Evidence
 
 **Date:** 2026-11-09  
-**Branch:** `feat/pozzolan-master-skills-factory`  
 **Prior commits verified:** `9bcbfbc`, `a925819`  
 **Package version:** 0.2.0
 

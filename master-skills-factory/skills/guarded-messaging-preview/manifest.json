@@ -29,6 +29,6 @@
     "codex"
   ],
   "verification": "cd master-skills-factory && npm test",
-  "rollback": "Revert master-skills-factory commits on feat/pozzolan-master-skills-factory",
+  "rollback": "Revert the master-skills-factory commit(s)",
   "provenance": "Reference trade-desk patterns generalized 2026-11-09 phase2"
 }

@@ -2,7 +2,6 @@
 
 **Date:** 2026-11-09  
 **Method:** focused3 THINK→EXECUTE→PROVE + evidence-before-claim + test-first-slice  
-**Branch (rctc-skill):** `feat/pozzolan-master-skills-factory`
 
 ## Proven
 
