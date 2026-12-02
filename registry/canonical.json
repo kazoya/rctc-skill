@@ -1,13 +1,13 @@
 {
   "schema": "rctc.canonical-registry.v1",
-  "generated_at": "2026-11-11T09:54:46.962Z",
+  "generated_at": "2026-12-01T19:37:53.639Z",
   "generated_from": "git ls-files",
   "composition_law": "Reuse -> Compose -> Extend -> Generate New",
   "metrics": {
-    "discovered_skill_records": 77,
-    "canonical_capabilities": 72,
+    "discovered_skill_records": 82,
+    "canonical_capabilities": 77,
     "multi_install_capabilities": 5,
-    "public_claim": "72 canonical capabilities (77 tracked SKILL.md installations — not independent product claims)"
+    "public_claim": "77 canonical capabilities (82 tracked SKILL.md installations — not independent product claims)"
   },
   "capabilities": [
     {
@@ -701,6 +701,27 @@
       "executable_default": "packs/programmer-essentials-20/github-actions-min-ci/SKILL.md"
     },
     {
+      "canonical_id": "guarded-messaging-preview",
+      "kind": "canonical_capability",
+      "title": "guarded-messaging-preview",
+      "description": "Build WhatsApp deep-link previews and guarded inbound auto-replies that never invent sell prices. Local messaging adapter refuses send. Compose later with an external gateway or grounded-answer service under owner authorization. Live send remains NOT_IMPLEMENTED.",
+      "primary_installation_id": "guarded-messaging-preview::0",
+      "installations": [
+        {
+          "installation_id": "guarded-messaging-preview::0",
+          "path": "master-skills-factory/skills/guarded-messaging-preview/SKILL.md",
+          "folder": "master-skills-factory/skills/guarded-messaging-preview",
+          "kind": "nested_skill",
+          "description_snippet": "Build WhatsApp deep-link previews and guarded inbound auto-replies that never invent sell prices. Local messaging adapte",
+          "content_sha256": "5f036d9297a8c38941a352d6a095e69c4f629d1ea0e4a907edac619f23885ab2",
+          "pointer": false
+        }
+      ],
+      "installation_count": 1,
+      "ambiguity": "single",
+      "executable_default": "master-skills-factory/skills/guarded-messaging-preview/SKILL.md"
+    },
+    {
       "canonical_id": "htpaap",
       "kind": "canonical_capability",
       "title": "htpaap",
@@ -741,6 +762,27 @@
       "installation_count": 1,
       "ambiguity": "single",
       "executable_default": "packs/programmer-essentials-20/incident-debug-playbook/SKILL.md"
+    },
+    {
+      "canonical_id": "inquiry-validate-quote",
+      "kind": "canonical_capability",
+      "title": "inquiry-validate-quote",
+      "description": "Parse customer free-text choices, validate completeness, apply pricing guardrails with integer minor-unit money, and emit INCOMPLETE_RFQ or APPROVED_QUOTATION. Rejects prompt/price injection. Use for trade-desk quotation logic without claiming live messaging.",
+      "primary_installation_id": "inquiry-validate-quote::0",
+      "installations": [
+        {
+          "installation_id": "inquiry-validate-quote::0",
+          "path": "master-skills-factory/skills/inquiry-validate-quote/SKILL.md",
+          "folder": "master-skills-factory/skills/inquiry-validate-quote",
+          "kind": "nested_skill",
+          "description_snippet": "Parse customer free-text choices, validate completeness, apply pricing guardrails with integer minor-unit money, and emi",
+          "content_sha256": "333e048a0444a63dc955b4361038a33a7256b2e80431af97ca015f778743b4a3",
+          "pointer": false
+        }
+      ],
+      "installation_count": 1,
+      "ambiguity": "single",
+      "executable_default": "master-skills-factory/skills/inquiry-validate-quote/SKILL.md"
     },
     {
       "canonical_id": "langflow-flow-sketch",
@@ -846,6 +888,27 @@
       "installation_count": 1,
       "ambiguity": "single",
       "executable_default": "master-brain/skills/master-brain/SKILL.md"
+    },
+    {
+      "canonical_id": "master-skills-factory",
+      "kind": "canonical_capability",
+      "title": "master-skills-factory",
+      "description": "Portland–Pozzolanic master skills factory for sector-configurable trade desks. Compose catalog → parse → validate → pricing guards → quotation → local store → WhatsApp preview → inbound guard → verified outcome. Use when extracting reusable business workflows from reference trade desks or porting across industries. Never claim live WhatsApp send or production gateway readiness without evidence.",
+      "primary_installation_id": "master-skills-factory::0",
+      "installations": [
+        {
+          "installation_id": "master-skills-factory::0",
+          "path": "master-skills-factory/SKILL.md",
+          "folder": "master-skills-factory",
+          "kind": "primary_tree",
+          "description_snippet": "Portland–Pozzolanic master skills factory for sector-configurable trade desks. Compose catalog → parse → validate → pric",
+          "content_sha256": "4263bdb488d042272aff150d463ac3b16bbb252236e02a5137cf91082b48555c",
+          "pointer": false
+        }
+      ],
+      "installation_count": 1,
+      "ambiguity": "single",
+      "executable_default": "master-skills-factory/SKILL.md"
     },
     {
       "canonical_id": "muqasa-maintenance",
@@ -1151,7 +1214,7 @@
           "folder": ".",
           "kind": "primary_tree",
           "description_snippet": "Structure or improve AI prompts and implementation briefs with Role, Context, Task, and Constraints. Use when a request ",
-          "content_sha256": "647d6106a64ead43e001384cbf27138d2f8abba83086ca44c5afc0fe76568586",
+          "content_sha256": "50a939b48429888bcce04f3114dbcf1a095bf80e5086945306080939b1987ee1",
           "pointer": false
         }
       ],
@@ -1242,6 +1305,27 @@
       "installation_count": 1,
       "ambiguity": "single",
       "executable_default": "secretsinnextcss/SKILL.md"
+    },
+    {
+      "canonical_id": "sector-catalog-config",
+      "kind": "canonical_capability",
+      "title": "sector-catalog-config",
+      "description": "Configure a sector product catalog, aliases, destinations, units, and market reference book for master-skills-factory. Use before parsing inquiries or when switching industries via JSON sector config. Do not enable clinical decisions.",
+      "primary_installation_id": "sector-catalog-config::0",
+      "installations": [
+        {
+          "installation_id": "sector-catalog-config::0",
+          "path": "master-skills-factory/skills/sector-catalog-config/SKILL.md",
+          "folder": "master-skills-factory/skills/sector-catalog-config",
+          "kind": "nested_skill",
+          "description_snippet": "Configure a sector product catalog, aliases, destinations, units, and market reference book for master-skills-factory. U",
+          "content_sha256": "d5fcfc8e5907356f45431ecde7fafd0152eb870de6a39431d3f4cc07bd8eda4a",
+          "pointer": false
+        }
+      ],
+      "installation_count": 1,
+      "ambiguity": "single",
+      "executable_default": "master-skills-factory/skills/sector-catalog-config/SKILL.md"
     },
     {
       "canonical_id": "security-bounty-window",
@@ -1482,6 +1566,27 @@
       "installation_count": 1,
       "ambiguity": "single",
       "executable_default": "update-zip-skill/SKILL.md"
+    },
+    {
+      "canonical_id": "verified-trade-outcome",
+      "kind": "canonical_capability",
+      "title": "verified-trade-outcome",
+      "description": "Record verified outcomes after a desk assessment. CSAT stays unknown without explicit feedback. Enforces tenant isolation and idempotent case persistence for synthetic local stores. Use with evidence-before-claim.",
+      "primary_installation_id": "verified-trade-outcome::0",
+      "installations": [
+        {
+          "installation_id": "verified-trade-outcome::0",
+          "path": "master-skills-factory/skills/verified-trade-outcome/SKILL.md",
+          "folder": "master-skills-factory/skills/verified-trade-outcome",
+          "kind": "nested_skill",
+          "description_snippet": "Record verified outcomes after a desk assessment. CSAT stays unknown without explicit feedback. Enforces tenant isolatio",
+          "content_sha256": "e447734e885dde0e61b7a3529b2c4fdf8ccf3090d8c092669a4cd7d8d938d19e",
+          "pointer": false
+        }
+      ],
+      "installation_count": 1,
+      "ambiguity": "single",
+      "executable_default": "master-skills-factory/skills/verified-trade-outcome/SKILL.md"
     },
     {
       "canonical_id": "web-marketing-and-personal-builder-super-skill",
