@@ -27,6 +27,7 @@ One entry per capability. Edit that path. Other installations are host copies, v
 - `ecc-harness` → `ecc-harness/SKILL.md`
 - `ethical-bugbounty-training` → `tracks/bug-bounty/SKILL.md`
 - `evidence-before-claim` → `evidence-before-claim/SKILL.md`
+- `execution-discipline-7` → `execution-discipline-7/SKILL.md`
 - `factory-sales-concept` → `factory-sales-concept/SKILL.md`
 - `flutter-dart-app` → `portfolio-commander/skills/flutter-dart-app/SKILL.md`
 - `focus-council` → `focus-council/SKILL.md`
