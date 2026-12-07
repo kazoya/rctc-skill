@@ -53,6 +53,51 @@ catalog:
   focused3-agentic-phases:
     from: rctc-skill
     dir: focused3-agentic-phases
+  claude-code-addons-router:
+    from: rctc-skill
+    dir: packs/claude-code-addons-2026-12/claude-code-addons-router
+  matt-pocock-engineering:
+    from: rctc-skill
+    dir: packs/claude-code-addons-2026-12/matt-pocock-engineering
+  superpowers-rctc:
+    from: rctc-skill
+    dir: packs/claude-code-addons-2026-12/superpowers-rctc
+  taste-skill-cursor:
+    from: rctc-skill
+    dir: packs/claude-code-addons-2026-12/taste-skill-cursor
+  hyperframes-video:
+    from: rctc-skill
+    dir: packs/claude-code-addons-2026-12/hyperframes-video
+  anthropic-document-skills:
+    from: rctc-skill
+    dir: packs/claude-code-addons-2026-12/anthropic-document-skills
+  session-memory-rctc:
+    from: rctc-skill
+    dir: packs/claude-code-addons-2026-12/session-memory-rctc
+  humanizer-copy:
+    from: rctc-skill
+    dir: packs/claude-code-addons-2026-12/humanizer-copy
+  last-30-days-research:
+    from: rctc-skill
+    dir: packs/claude-code-addons-2026-12/last-30-days-research
+  claude-seo-audit:
+    from: rctc-skill
+    dir: packs/claude-code-addons-2026-12/claude-seo-audit
+  game-studios-rctc:
+    from: rctc-skill
+    dir: packs/claude-code-addons-2026-12/game-studios-rctc
+  design-taste-rctc:
+    from: rctc-skill
+    dir: packs/programmer-essentials-20/design-taste-rctc
+  arabic-stage-craft:
+    from: rctc-skill
+    dir: arabic-stage-craft
+
+portfolio_addon_skills:
+  - claude-code-addons-router
+  - session-memory-rctc
+  - superpowers-rctc
+  - matt-pocock-engineering
 
 # One install target per product (avoid duplicating on c-belt + c-belt-apca-smarthelp)
 bundles:

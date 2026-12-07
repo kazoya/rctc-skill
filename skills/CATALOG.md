@@ -13,7 +13,10 @@ One entry per capability. Edit that path. Other installations are host copies, v
 - `belt-apca-smarthelp-cx` → `portfolio-commander/skills/belt-apca-smarthelp-cx/SKILL.md`
 - `belt-gateway-php` → `portfolio-commander/skills/belt-gateway-php/SKILL.md`
 - `bitter-truth-delivery-audit` → `bitter-truth-delivery-audit/SKILL.md`
+- `anthropic-document-skills` → `packs/claude-code-addons-2026-12/anthropic-document-skills/SKILL.md`
 - `chatgpt-bridge-lane` → `chatgpt-bridge-lane/SKILL.md`
+- `claude-code-addons-router` → `packs/claude-code-addons-2026-12/claude-code-addons-router/SKILL.md`
+- `claude-seo-audit` → `packs/claude-code-addons-2026-12/claude-seo-audit/SKILL.md`
 - `client-auto-reply` → `client-auto-reply/SKILL.md`
 - `consistent-character-video` → `packs/programmer-essentials-20/consistent-character-video/SKILL.md`
 - `continuous-improving` → `continuous-improving/SKILL.md`
@@ -33,6 +36,11 @@ One entry per capability. Edit that path. Other installations are host copies, v
 - `focus-council` → `focus-council/SKILL.md`
 - `focused3-agentic-phases` → `focused3-agentic-phases/SKILL.md`
 - `free-for-dev-picker` → `packs/oss-free-stack-2026-11/free-for-dev-picker/SKILL.md`
+- `game-studios-rctc` → `packs/claude-code-addons-2026-12/game-studios-rctc/SKILL.md`
+- `humanizer-copy` → `packs/claude-code-addons-2026-12/humanizer-copy/SKILL.md`
+- `hyperframes-video` → `packs/claude-code-addons-2026-12/hyperframes-video/SKILL.md`
+- `last-30-days-research` → `packs/claude-code-addons-2026-12/last-30-days-research/SKILL.md`
+- `matt-pocock-engineering` → `packs/claude-code-addons-2026-12/matt-pocock-engineering/SKILL.md`
 - `git-worktree-flow` → `packs/programmer-essentials-20/git-worktree-flow/SKILL.md`
 - `github-actions-min-ci` → `packs/programmer-essentials-20/github-actions-min-ci/SKILL.md`
 - `htpaap` → `htpaap/SKILL.md`
@@ -48,6 +56,9 @@ One entry per capability. Edit that path. Other installations are host copies, v
 - `open-design-assistant` → `packs/oss-free-stack-2026-11/open-design-assistant/SKILL.md`
 - `openhands-agent-gate` → `packs/oss-free-stack-2026-11/openhands-agent-gate/SKILL.md`
 - `oss-free-stack-router` → `packs/oss-free-stack-2026-11/oss-free-stack-router/SKILL.md`
+- `session-memory-rctc` → `packs/claude-code-addons-2026-12/session-memory-rctc/SKILL.md`
+- `superpowers-rctc` → `packs/claude-code-addons-2026-12/superpowers-rctc/SKILL.md`
+- `taste-skill-cursor` → `packs/claude-code-addons-2026-12/taste-skill-cursor/SKILL.md`
 - `owner-credential-vault` → `packs/programmer-essentials-20/owner-credential-vault/SKILL.md`
 - `portfolio-commander` → `portfolio-commander/skill/SKILL.md`
 - `portfolio-skills-router` → `portfolio-commander/skills/portfolio-skills-router/SKILL.md`

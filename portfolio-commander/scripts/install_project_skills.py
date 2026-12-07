@@ -88,6 +88,14 @@ def copy_skill(src: Path, dest: Path, dry_run: bool) -> None:
     shutil.copytree(src, dest, ignore=shutil.ignore_patterns(".git", "__pycache__", ".venv", "node_modules"))
 
 
+def merge_addon_skills(skill_names: list[str] | None, addons: list[str]) -> list[str]:
+    out = list(skill_names or [])
+    for name in addons:
+        if name not in out:
+            out.append(name)
+    return out
+
+
 def install_list(
     target_root: Path,
     skill_names: list[str],
@@ -118,6 +126,7 @@ def main() -> None:
     cfg = load_yaml(map_path)
     catalog = cfg.get("catalog", {})
     sources = {k: expand(v) for k, v in cfg.get("sources", {}).items()}
+    portfolio_addons = cfg.get("portfolio_addon_skills", [])
     policy = cfg.get("install_policy", {})
     dry_run = bool(policy.get("dry_run"))
     lifecycle_map = registry_lifecycle_by_id()
@@ -149,6 +158,15 @@ def main() -> None:
         copy_skill(f3_src, f3_dest, dry_run)
         print(f"User skill: {f3_dest}")
 
+    for skill_name in portfolio_addons:
+        src = resolve_source(catalog, sources, skill_name)
+        if not src:
+            print(f"  SKIP portfolio addon (missing catalog): {skill_name}", file=sys.stderr)
+            continue
+        dest = USER_SKILLS / skill_name
+        copy_skill(src, dest, dry_run)
+        print(f"User addon: {dest}")
+
     for bundle_name, bundle in cfg.get("bundles", {}).items():
         ids = bundle.get("registry_ids", [])
         if any(should_skip_project(pid, policy, lifecycle_map, ovr) for pid in ids):
@@ -160,7 +178,8 @@ def main() -> None:
             path = Path(expand(primary))
             if path.is_dir():
                 print(f"Bundle {bundle_name} -> {path}")
-                install_list(path, bundle.get("skills", []), catalog, sources, dry_run, manifest["installs"])
+                skills = merge_addon_skills(bundle.get("skills", []), portfolio_addons)
+                install_list(path, skills, catalog, sources, dry_run, manifest["installs"])
             else:
                 print(f"  SKIP missing path: {path}", file=sys.stderr)
 
@@ -168,13 +187,15 @@ def main() -> None:
             np = Path(expand(entry.get("path", "")))
             if np.is_dir():
                 print(f"  nested -> {np}")
-                install_list(np, entry.get("skills", []), catalog, sources, dry_run, manifest["installs"])
+                skills = merge_addon_skills(entry.get("skills", []), portfolio_addons)
+                install_list(np, skills, catalog, sources, dry_run, manifest["installs"])
 
         for path_str, skills in (bundle.get("skills_by_path") or {}).items():
             np = Path(expand(path_str))
             if np.is_dir():
                 print(f"  by_path -> {np}")
-                install_list(np, skills, catalog, sources, dry_run, manifest["installs"])
+                merged = merge_addon_skills(skills, portfolio_addons)
+                install_list(np, merged, catalog, sources, dry_run, manifest["installs"])
 
     manifest_path = PORTFOLIO / "project-skills-manifest.json"
     if not dry_run:

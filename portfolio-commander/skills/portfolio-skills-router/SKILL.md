@@ -39,6 +39,7 @@ This copies skill folders into each project's `.cursor/skills/` (Cursor Agent Sk
 5. **P1 Belt:** prefer `belt-apca-smarthelp-cx`, `belt-gateway-php`, `bitter-truth-delivery-audit`, `ai-portability-advisor`.
 6. **RCTC prompts:** `rctc-method` on `rctc-skill` repo; global rule may still apply via `.cursor/rules/rctc.mdc`.
 7. **Factories:** `/factory-sales-concept` on `C:\Factories`, `C:\almajjarra`, `C:\Factories\Banoon`, `C:\NoorPlasticFactory` — inspect the public site, ask for missing WhatsApp/parent/differentiator, then seed the Arabic sales platform + GitHub + Vercel.
+8. **Claude Code add-ons (Cursor adapters):** start with `claude-code-addons-router` (`packs/claude-code-addons-2026-12/`). `portfolio_addon_skills` in the map installs router + core stack on every active bundle.
 
 ## Manual invoke
 

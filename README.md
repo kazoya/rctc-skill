@@ -8,6 +8,8 @@ Author: [Suhaib Asrawi (@kazoya)](https://github.com/kazoya). Provenance: [AUTHO
 
 Design work in this repo pairs two skills: the vendored [Taste Skill](vendor/leonxlnx-taste-skill/design-taste-frontend/SKILL.md) by [Leonxlnx](https://github.com/Leonxlnx/taste-skill) (MIT), and the RCTC adapter [design-taste-rctc](packs/programmer-essentials-20/design-taste-rctc/SKILL.md).
 
+**Dec 2026 — Claude Code add-ons pack:** Cursor adapters for the [ten-plugin roundup](https://moathalherani.com/ar/claude-code-addons) live under [`packs/claude-code-addons-2026-12/`](packs/claude-code-addons-2026-12/README.md). Start with `claude-code-addons-router`. Portfolio install: set `portfolio_addon_skills` in `project-skills-map.yaml` and run `portfolio-commander/scripts/install_project_skills.py`.
+
 The Arabic course that builds an agent by hand lives in its own MIT repo: [build-your-own-agent-ar](https://github.com/kazoya/build-your-own-agent-ar). Path: finish a lesson there → come here → `npm run install:starter`. This repository is the ready-skills step at the end of that path, not the course itself.
 
 ## Disclaimer
