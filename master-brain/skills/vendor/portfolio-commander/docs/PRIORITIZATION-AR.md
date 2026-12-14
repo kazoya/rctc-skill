@@ -19,7 +19,7 @@ python "%USERPROFILE%\.cursor\portfolio\scripts\scan_projects.py"
 ```xml
 <project
   id="c-apcasystems"
-  path="C:\apcasystems"
+  path="/tmp/rctc-synthetic/apcasystems"
   active="true"
   lifecycle="active"
   priority="1"
@@ -57,6 +57,6 @@ python "%USERPROFILE%\.cursor\portfolio\scripts\scan_projects.py"
 
 ```
 priority=1 revenue=yes: AIPRO, apcasystems
-priority=2: muqasa-jo, rctc-skill
+priority=2: example-marketplace-marketing, rctc-skill
 dormant: old-demo, xampp tests
 ```

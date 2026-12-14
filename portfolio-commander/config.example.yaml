@@ -3,7 +3,7 @@
 scan:
   cursor_workspace_storage: "%APPDATA%\\Cursor\\User\\workspaceStorage"
   extra_roots:
-    - "C:\\"
+    - "/tmp/rctc-synthetic//"
   always_include: []
   max_depth: 2
   exclude_dir_names:

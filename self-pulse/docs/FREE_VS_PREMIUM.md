@@ -11,4 +11,4 @@
 | Source in public MIT repo | Yes | **No** — private tree only |
 
 Premium path (local private, not published here):  
-`C:\master\files\self-pulse-agensi-premium\`
+`/tmp/rctc-synthetic/master/files\self-pulse-agensi-premium\`

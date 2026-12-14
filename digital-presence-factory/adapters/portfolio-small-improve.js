@@ -10,10 +10,10 @@ ${MARKER}
 Plan-only / gated execution for delivery portfolios:
 
 \`\`\`bash
-node C:/rctc-skill/digital-presence-factory/cli.js plan --type technical-delivery --source .
+node ./digital-presence-factory/cli.js plan --type technical-delivery --source .
 \`\`\`
 
-Quickstart: \`C:/rctc-skill/docs/QUICKSTART_60S.md\`
+Quickstart: \`./docs/QUICKSTART_60S.md\`
 
 Give RCTC one real developer problem. If it saves you time, Star [kazoya/rctc-skill](https://github.com/kazoya/rctc-skill) so another developer can find it. If you cannot sponsor the project, contribute a question, verified answer, compatibility result, example, recipe, skill, or share.
 ${MARKER}

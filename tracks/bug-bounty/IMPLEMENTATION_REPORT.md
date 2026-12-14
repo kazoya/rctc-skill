@@ -1,7 +1,7 @@
 # IMPLEMENTATION_REPORT — Ethical Bug-Bounty Training Track
 
 Date: 2026-09-19  
-Root: `C:\\ArabBank\\rctc-skill`  
+Root: `/tmp/rctc-synthetic/ArabBank/rctc-skill`  
 Release: **Unreleased** track; core `SKILL.md` remains `1.0.0`
 
 ## Motto

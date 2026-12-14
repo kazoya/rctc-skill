@@ -13,9 +13,9 @@
 
 ## الجملة التسويقية (verbatim)
 
-> **هل تعلم بانك من خلال هذه المهارة وقليل من الاعدادات تستطيع عمل موقع مثل muqasa-jo.com بحرفية بالغة وبدون ادنى تدخل خصوصا عنما تستعمل معها safe-forward-execution**
+> **هل تعلم بانك من خلال هذه المهارة وقليل من الاعدادات تستطيع عمل موقع مثل example-marketplace.example بحرفية بالغة وبدون ادنى تدخل خصوصا عنما تستعمل معها safe-forward-execution**
 
-English: with this skill and a few account settings you can ship **muqasa-jo.com-grade** craft with almost no babysitting — especially beside **safe-forward-execution**.
+English: with this skill and a few account settings you can ship **example-marketplace.example-grade** craft with almost no babysitting — especially beside **safe-forward-execution**.
 
 ---
 
@@ -72,7 +72,7 @@ web_marketing_and_personal-builder-super-skill/
 ├── MULTI_AGENT.md           ← parallel agents + Ollama hint
 ├── reference.md             ← stack & honesty
 ├── prompt-intakes.md        ← copy-paste prompts
-├── examples.md              ← Muqasa-Jo, Banoon, VStrata, …
+├── examples.md              ← Example Marketplace Marketing, Example Retail, VStrata, …
 └── CHECKLIST.md             ← delivery
 ```
 

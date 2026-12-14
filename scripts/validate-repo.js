@@ -123,18 +123,35 @@ function extractMarkdownLocalLinks(skillMdRel, body) {
 }
 
 function extractBareSiblingTicks(skillMdRel, body) {
+  // Soft Gate C only for bare *.md doc names (not consumer files like package.json / types.ts).
   const dir = path.posix.dirname(skillMdRel);
   const out = [];
   const tickRe = /`([^`\n]+)`/g;
   let m;
   while ((m = tickRe.exec(body))) {
     const raw = m[1].trim().replace(/\\/g, '/');
-    if (!/^[A-Za-z0-9_\-]+\.(md|ya?ml|json|ts|js|mjs|cjs|txt|ps1|sh)$/i.test(raw)) continue;
-    const cand = path.posix.normalize(path.posix.join(dir === '.' ? '' : dir, raw)).replace(/^\.\//, '');
-    out.push({ raw, candidates: [cand] });
+    if (!/^[A-Za-z0-9_\-]+\.md$/i.test(raw)) continue;
+    const sibling = path.posix.normalize(path.posix.join(dir === '.' ? '' : dir, raw)).replace(/^\.\//, '');
+    const candidates = [sibling, raw];
+    if (raw.toUpperCase() === 'SAFETY_MODEL.MD') {
+      candidates.push('tracks/bug-bounty/SAFETY_MODEL.md');
+    }
+    if (dir.startsWith('update-zip-skill') && /^(ASK|CONSTRAINTS|SUMMARY)\.md$/i.test(raw)) {
+      candidates.push(
+        `update-zip-skill/profiles/web-project/${raw}`,
+        `update-zip-skill/profiles/portfolio-site/${raw}`
+      );
+    }
+    out.push({ raw, candidates: [...new Set(candidates)] });
   }
   return out;
 }
+
+/** Intentional install-name ≠ folder cases (pointer / nested skill folders). */
+const SLUG_MISMATCH_ALLOWLIST = new Set([
+  'docs/SKILL.md',
+  'portfolio-commander/skill/SKILL.md',
+]);
 
 function main() {
   const errors = [];
@@ -211,7 +228,12 @@ function main() {
 
     const name = String(fm.meta.name || '').trim();
     const folder = folderSlug(sp);
-    if (name && folder && normalizeSlug(name) !== normalizeSlug(folder)) {
+    if (
+      name &&
+      folder &&
+      normalizeSlug(name) !== normalizeSlug(folder) &&
+      !SLUG_MISMATCH_ALLOWLIST.has(sp)
+    ) {
       warnings.push({
         gate: 'G',
         code: 'slug_folder_mismatch',

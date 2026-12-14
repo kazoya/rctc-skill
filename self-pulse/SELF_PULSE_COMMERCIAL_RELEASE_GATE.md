@@ -2,9 +2,9 @@
 
 **Date:** 2026-10-22  
 **Branch:** `feat/self-pulse-skill` (unpushed)  
-**Free:** `C:\rctc-skill\self-pulse`  
-**Premium:** `C:\master\files\self-pulse-agensi-premium`  
-**Artifacts:** `C:\master\files\self-pulse-release-artifacts`  
+**Free:** `.\self-pulse`  
+**Premium:** `/tmp/rctc-synthetic/master/files\self-pulse-agensi-premium`  
+**Artifacts:** `/tmp/rctc-synthetic/master/files\self-pulse-release-artifacts`  
 
 **Audit scope:** Pre-release verification only. No GitHub push, PR, marketplace submit, payment, SELF edits, or external deploy.
 
@@ -47,8 +47,8 @@ Demonstrable Premium advantages: persistent customer store, windowed calibration
 
 | Check | Result |
 |---|---|
-| `C:\rctc-skill\self-pulse-agensi-premium` exists? | **No** |
-| Premium under `C:\master\files\...`? | **Yes** |
+| `.\self-pulse-agensi-premium` exists? | **No** |
+| Premium under `/tmp/rctc-synthetic/master/files\...`? | **Yes** |
 | Premium ZIP inside `rctc-skill`? | **No** (artifacts root outside MIT) |
 | `git status` shows only `?? self-pulse/` | **Yes** |
 
@@ -119,7 +119,7 @@ Isolation enforced (`ISOLATION_VIOLATION`). CSAT score remains `null` unless exp
 | Timeline illustration | `self-pulse/examples/TIMELINE_ILLUSTRATION.md` |
 | Agensi description | `self-pulse-agensi-premium/docs/AGENSI_PRODUCT_DESCRIPTION.md` |
 | Suggested price | **$29/mo** — `pending_owner_approval` |
-| ZIP + SHA-256 | `C:\master\files\self-pulse-release-artifacts\ARCHIVE_SHA256.json` |
+| ZIP + SHA-256 | `/tmp/rctc-synthetic/master/files\self-pulse-release-artifacts\ARCHIVE_SHA256.json` |
 
 ### Archive checksums (local)
 

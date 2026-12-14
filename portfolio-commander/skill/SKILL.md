@@ -45,7 +45,7 @@ python "%USERPROFILE%\.cursor\portfolio\scripts\scan_projects.py"
 | 1 | APCA SmartHelp CX — واتساب، حجز، handoff (Belt, SmartHelp, AIPRO) |
 | 2 | صوت/دور/موقع APCA — باقة على نفس المنتج |
 | 3 | Bug Bounty — وقت محدود فقط |
-| 4 | Muqasa — صيانة حرجة فقط |
+| 4 | Example Marketplace — صيانة حرجة فقط |
 | 5 | ERP وما شابه — لا بدون عقد ودفعة |
 | 6 | ARC — بحث جانبي ضيق |
 

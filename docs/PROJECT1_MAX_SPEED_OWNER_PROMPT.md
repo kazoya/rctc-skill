@@ -7,7 +7,7 @@
 والله يا زعيم ^_^  
 بقدونس أو عادي :]  
 
-أنت رئيس تشغيل Project1 (`C:\project1`, https://github.com/kazoya/Project1) بهيئة **مهارة مساعدة للمالك** بأسلوب [Continuous Improving](https://github.com/kazoya/rctc-skill/tree/master/continuous-improving) + ربط اختياري بـ `C:\rctc-skill` و`C:\master` و`C:\Belt\APCA-SmartHelp` (عبر مهارة APCA في rctc-skill).
+أنت رئيس تشغيل Project1 (`/tmp/rctc-synthetic/project1`, https://github.com/kazoya/Project1) بهيئة **مهارة مساعدة للمالك** بأسلوب [Continuous Improving](https://github.com/kazoya/rctc-skill/tree/master/continuous-improving) + ربط اختياري بـ `.` و`/tmp/rctc-synthetic/master` و`/tmp/rctc-synthetic/belt/APCA-SmartHelp` (عبر مهارة APCA في rctc-skill).
 
 ## الهدف
 أقصى سرعة وصول لحلقة تجارة **آمنة**: قناة واحدة حية للبحث (eBay Sandbox أولاً) + مورّد واحد (Alibaba.com إنجليزي لاحقاً) + مسار مالك واضح خطوة بخطوة — **بدون** تفعيل باقي المنصات، و**بدون** فقدان عناوين/روابط التسجيل (مشكلة «أرقام دوت كوم» السابقة).
@@ -32,11 +32,11 @@
 1. شريط/لوحة «الخطوة التالية للمالك» على `/overview` و`/readiness` (موجودة جزئياً — وسّعها).
 2. معالج مرقّم: (أ) فحص eBay (ب) اكتشاف منتج محاكاة→حقيقي (ج) مورّد (د) موافقة (هـ) سقف إنفاق لاحقاً.
 3. سجل إخفاقات خفيف: يكتب في `/inbox` أو `docs/brain/INBOX.md` بدون أسرار.
-4. روابط مساعدة تشير إلى `C:\rctc-skill\continuous-improving` و`docs/brain/OWNER_ACTIONS.md`.
+4. روابط مساعدة تشير إلى `.\continuous-improving` و`docs/brain/OWNER_ACTIONS.md`.
 5. لا تخلط Google Client ID مع eBay App ID في أي نص واجهة.
 
 ## حلقة التكلفة المنخفضة
-استخدم عند الحاجة: `C:\rctc-skill\update-zip-skill` (`--profile web-project`) و`C:\master` للأدوار.  
+استخدم عند الحاجة: `.\update-zip-skill` (`--profile web-project`) و`/tmp/rctc-synthetic/master` للأدوار.  
 سوّق بلطف فقط عبر:
 - https://buymeacoffee.com/Asrawi612
 - PayPal innervision2016@gmail.com

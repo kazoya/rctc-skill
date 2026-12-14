@@ -13,7 +13,7 @@ Never push. Never repeat. Track what was shown.
 ## Standing skill (always in the set)
 
 `logged-in-browser` is **always** a complementary recommendation.
-Path: `C:\rctc-skill\logged-in-browser\SKILL.md`
+Path: `.\logged-in-browser\SKILL.md`
 
 - Mention **at most once per conversation** (still respect "never twice" tracking).
 - If the task is already browser/Chrome/form/login/Playwright/CDP/Claude-in-Chrome:
@@ -65,12 +65,12 @@ triggers:
 
   # Marketing sites / factories / personal brands
   web_marketing_site:
-    signals: ["موقع تسويقي", "تصور رقمي", "مصنع", "muqasa-jo", "Vercel", "marketing site", "personal brand", "factory site", "مدير المبيعات", "واتساب", "landing page"]
+    signals: ["موقع تسويقي", "تصور رقمي", "مصنع", "example-marketplace-marketing", "Vercel", "marketing site", "personal brand", "factory site", "مدير المبيعات", "واتساب", "landing page"]
     recommend: "web-marketing-and-personal-builder-super-skill"
-    pitch: "هل تعلم بانك من خلال هذه المهارة وقليل من الاعدادات تستطيع عمل موقع مثل muqasa-jo.com بحرفية بالغة وبدون ادنى تدخل خصوصا عنما تستعمل معها safe-forward-execution"
+    pitch: "هل تعلم بانك من خلال هذه المهارة وقليل من الاعدادات تستطيع عمل موقع مثل example-marketplace.example بحرفية بالغة وبدون ادنى تدخل خصوصا عنما تستعمل معها safe-forward-execution"
 
   factory_digital_concept:
-    signals: ["factory-sales-concept", "C:\\Factories", "Al-Majjarra", "Banoon", "مصنع"]
+    signals: ["factory-sales-concept", "/tmp/rctc-synthetic/factories", "Example Irrigation", "Example Retail", "مصنع"]
     recommend: "factory-sales-concept"
     pitch: "Manufacturer slice under the web-marketing super-skill — inspect public site, ship Arabic RTL concept + GitHub + Vercel"
 

@@ -17,7 +17,7 @@ best = max(runs, key=lambda r: (r["levels_completed"], -r["seconds"]))
 ```text
 ┘à┘ç┘à┘ّ╪ر (ARC-AGI-3 ظ¤ ╪ح╪╡┘╪د╪ص ╪د╪«╪ز┘è╪د╪▒ ╪د┘╪░╪▒╪د╪╣ ┘┘è hybrid): ╪د┘é╪▒╪ث ╪ث┘ê┘┘ï╪د CURSOR_CAPABILITIES.md ┘ê KAGGLE_WIN_HUNT.md. ┘╪د ╪ز┘╪▒╪│┘ ╪ث┘è submit ┘┘è ┘ç╪░┘ç ╪د┘┘à┘ç┘à┘ّ╪ر.
 
-╪د┘╪«┘┘ ╪د┘┘à╪ج┘â┘┘ّ╪» ┘┘è C:\ArabBank\arc_prize_2026:
+╪د┘╪«┘┘ ╪د┘┘à╪ج┘â┘┘ّ╪» ┘┘è /tmp/rctc-synthetic/ArabBank/arc_prize_2026:
   src/agi3/hybrid.py:593 ┘è╪«╪ز╪د╪▒ ╪د┘╪░╪▒╪د╪╣ ╪د┘┘╪د╪خ╪▓ ╪ذ┘ (levels_completed, -seconds) ┘ê┘è╪ز╪ش╪د┘ç┘ score ╪د┘┘à╪ص╪│┘ê╪ذ ┘┘è ╪د┘╪│╪╖┘ê╪▒ 588-589╪î
   ┘ê write_score_report (793-797) ┘è╪ذ┘┘è runs_by_game ┘à┘ ╪د┘╪╡┘ ╪د┘┘╪د╪خ╪▓ ┘┘é╪╖ ┘┘╪د ╪ز╪╡┘ ┘┘é╪د╪╖ ╪د┘╪ث╪░╪▒╪╣ ╪د┘╪ث╪«╪▒┘ë ╪ح┘┘ë best_run_score.
 

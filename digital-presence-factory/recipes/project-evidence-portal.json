@@ -14,6 +14,6 @@
   "verify": [
     "project-native verify if any"
   ],
-  "proving_ground": "C:\\\\project1 (read-only unless owner asks changes)",
+  "proving_ground": "/tmp/rctc-synthetic/project1 (read-only unless owner asks changes)",
   "notes": "Never lift Project1 buyHalt/Dry Run to demo RCTC."
 }

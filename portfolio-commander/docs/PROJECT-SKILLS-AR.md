@@ -10,7 +10,7 @@ Cursor يكتشف المهارات من:
 1. انسخ الخريطة:
 
 ```powershell
-Copy-Item "C:\rctc-skill\portfolio-commander\project-skills-map.example.yaml" `
+Copy-Item ".\portfolio-commander\project-skills-map.example.yaml" `
   "$env:USERPROFILE\.cursor\portfolio\project-skills-map.yaml"
 ```
 
@@ -25,22 +25,22 @@ python "$env:USERPROFILE\.cursor\portfolio\scripts\install_project_skills.py"
 أو من المستودع:
 
 ```powershell
-python "C:\rctc-skill\portfolio-commander\scripts\install_project_skills.py"
+python ".\portfolio-commander\scripts\install_project_skills.py"
 ```
 
 ## ماذا يُثبَّت؟
 
 | حزمة | مسار | مهارات |
 |------|------|--------|
-| belt-cx | `C:\Belt` + nested | SmartHelp CX, gateway PHP, bitter-truth, portability, portfolio |
-| aipro-hub | `C:\AIPRO` | portfolio, portability, bitter-truth |
-| smart-branch | `C:\atalkingQMS` | portfolio, portability, SmartHelp CX |
+| belt-cx | `/tmp/rctc-synthetic/belt` + nested | SmartHelp CX, gateway PHP, bitter-truth, portability, portfolio |
+| aipro-hub | `/tmp/rctc-synthetic/AIPRO` | portfolio, portability, bitter-truth |
+| smart-branch | `/tmp/rctc-synthetic/atalkingQMS` | portfolio, portability, SmartHelp CX |
 | apca-web | apcasystems / apccasystems.com | marketing, portfolio |
-| muqasa | `C:\muqasa` | maintenance, bitter-truth |
-| bounty | `C:\gandalf` | security-bounty-window |
-| rctc-repo | `C:\rctc-skill` | rctc-method, portfolio, portability, focused3-agentic-phases |
-| omniagent | `C:\airealpro\chatbase` | `/focused3-agentic-phases` نظام THINK→EXECUTE→PROVE |
-| factories | `C:\Factories` + المجرة + بنون + نور | `/factory-sales-concept` تصور رقمي للمصنع ثم GitHub وVercel |
+| example-marketplace | `/tmp/rctc-synthetic/marketplace` | maintenance, bitter-truth |
+| bounty | `/tmp/rctc-synthetic/gandalf` | security-bounty-window |
+| rctc-repo | `.` | rctc-method, portfolio, portability, focused3-agentic-phases |
+| omniagent | `/tmp/rctc-synthetic/chat-agent` | `/focused3-agentic-phases` نظام THINK→EXECUTE→PROVE |
+| factories | `/tmp/rctc-synthetic/factories/*` + example-irrigation + example-retail + example-plastics | `/factory-sales-concept` تصور رقمي للمصنع ثم GitHub وVercel |
 
 المشاريع `lifecycle: dormant` أو `role: backup` **لا تُثبَّت** عليها حزمة (سياسة الخريطة).
 

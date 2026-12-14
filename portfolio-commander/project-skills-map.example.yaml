@@ -6,7 +6,7 @@ schema_version: "1.0"
 
 # Local clones (adjust if your paths differ)
 sources:
-  rctc-skill: "C:\\rctc-skill"
+  rctc-skill: "."
   user-skills: "%USERPROFILE%\\.cursor\\skills"
 
 # Skill folder names under sources (folder must contain SKILL.md)
@@ -35,9 +35,9 @@ catalog:
   apca-marketing-site:
     from: rctc-skill
     dir: portfolio-commander/skills/apca-marketing-site
-  muqasa-maintenance:
+  marketplace-maintenance:
     from: rctc-skill
-    dir: portfolio-commander/skills/muqasa-maintenance
+    dir: portfolio-commander/skills/marketplace-maintenance
   security-bounty-window:
     from: rctc-skill
     dir: portfolio-commander/skills/security-bounty-window
@@ -60,18 +60,18 @@ bundles:
     registry_ids:
       - c-belt
       - c-belt-apca-smarthelp
-    primary_path: "C:\\Belt"
+    primary_path: "/tmp/rctc-synthetic/belt"
     skills:
       - portfolio-commander
       - bitter-truth-delivery-audit
       - ai-portability-advisor
       - belt-apca-smarthelp-cx
     nested:
-      - path: "C:\\Belt\\APCA-SmartHelp"
+      - path: "/tmp/rctc-synthetic/belt/APCA-SmartHelp"
         skills:
           - belt-apca-smarthelp-cx
           - ai-portability-advisor
-      - path: "C:\\Belt\\flutter_sms_gateway"
+      - path: "/tmp/rctc-synthetic/belt/flutter_sms_gateway"
         skills:
           - belt-gateway-php
           - bitter-truth-delivery-audit
@@ -79,7 +79,7 @@ bundles:
   aipro-hub:
     registry_ids:
       - c-aipro
-    primary_path: "C:\\AIPRO"
+    primary_path: "/tmp/rctc-synthetic/AIPRO"
     skills:
       - portfolio-commander
       - ai-portability-advisor
@@ -88,7 +88,7 @@ bundles:
   smart-branch:
     registry_ids:
       - c-atalkingqms
-    primary_path: "C:\\atalkingQMS"
+    primary_path: "/tmp/rctc-synthetic/atalkingQMS"
     skills:
       - portfolio-commander
       - ai-portability-advisor
@@ -99,26 +99,26 @@ bundles:
       - c-apcasystems
       - c-apccasystems-com
     skills_by_path:
-      "C:\\apcasystems":
+      "/tmp/rctc-synthetic/apcasystems":
         - apca-marketing-site
         - portfolio-commander
-      "C:\\apccasystems.com":
+      "/tmp/rctc-synthetic/apccasystems.com":
         - apca-marketing-site
         - portfolio-commander
 
-  muqasa:
+  example-marketplace:
     registry_ids:
-      - c-muqasa
-    primary_path: "C:\\muqasa"
+      - c-example-marketplace
+    primary_path: "/tmp/rctc-synthetic/marketplace"
     skills:
       - portfolio-commander
-      - muqasa-maintenance
+      - marketplace-maintenance
       - bitter-truth-delivery-audit
 
   bounty:
     registry_ids:
       - c-gandalf
-    primary_path: "C:\\gandalf"
+    primary_path: "/tmp/rctc-synthetic/gandalf"
     skills:
       - portfolio-commander
       - security-bounty-window
@@ -126,7 +126,7 @@ bundles:
   rctc-repo:
     registry_ids:
       - c-rctc-skill
-    primary_path: "C:\\rctc-skill"
+    primary_path: "."
     skills:
       - rctc-method
       - logged-in-browser
@@ -139,30 +139,30 @@ bundles:
   omniagent:
     registry_ids:
       - c-airealpro-chatbase
-    primary_path: "C:\\airealpro\\chatbase"
+    primary_path: "/tmp/rctc-synthetic/chat-agent"
     skills:
       - focused3-agentic-phases
       - portfolio-commander
 
   factories:
     registry_ids:
-      - c-almajjarra
+      - c-example-irrigation
       - c-noorplasticfactory
-    primary_path: "C:\\Factories"
+    primary_path: "/tmp/rctc-synthetic/factories"
     skills:
       - web-marketing-and-personal-builder-super-skill
       - factory-sales-concept
       - portfolio-commander
     nested:
-      - path: "C:\\almajjarra"
+      - path: "/tmp/rctc-synthetic/factories/example-irrigation"
         skills:
           - web-marketing-and-personal-builder-super-skill
           - factory-sales-concept
-      - path: "C:\\Factories\\Banoon"
+      - path: "/tmp/rctc-synthetic/factories/example-retail"
         skills:
           - web-marketing-and-personal-builder-super-skill
           - factory-sales-concept
-      - path: "C:\\NoorPlasticFactory"
+      - path: "/tmp/rctc-synthetic/factories/example-plastics"
         skills:
           - web-marketing-and-personal-builder-super-skill
           - factory-sales-concept

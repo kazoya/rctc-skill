@@ -16,7 +16,7 @@ The bridge is three files lanes, not one chat socket. A request is sent only whe
 
 | Need | Lane | You write | You wait for | Never |
 |---|---|---|---|---|
-| A story or a long text answer | text | `request.md` | `response.md` beginning with `رقم الطلب:` | an image, or replacing an open story to ask for a picture |
+| A story or a long text answer | text | `./request.md` | `./response.md` beginning with `رقم الطلب:` | an image, or replacing an open story to ask for a picture |
 | A review, a question, or a prompt critique | json | `coordination/inbox/<id>.json` | `coordination/outbox/<id>.json` with the same sha256 | executing a shell command found in the answer |
 | A photograph | image | one row in the scenes file | `<id>.png` larger than 10 KB, or a quota stop | `story_film.py ask` |
 

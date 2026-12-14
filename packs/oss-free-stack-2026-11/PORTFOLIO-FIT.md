@@ -1,6 +1,6 @@
 # Portfolio fit ranking (ascending)
 
-Source review: WhatsApp stills in `C:\new_tech\files\11-11-2026` (11 Nov 2026).  
+Source review: WhatsApp stills in `/tmp/rctc-synthetic/new_tech/files/11-11-2026` (11 Nov 2026).  
 Order = **least → most useful** for current portfolio (`new_tech` media R&D, Maps SaaS, ExperTech Control, factories, Master Brain / Cursor).
 
 | # | Skill (new) | Closest skills we already have | Purpose | Benefit for us |

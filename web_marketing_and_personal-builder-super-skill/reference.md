@@ -12,10 +12,10 @@ Copy structure from a living reference — **style, not product content**:
 
 | Reference | Best for |
 |-----------|----------|
-| `C:\almajjarra` | Field / irrigation / human valve decision |
-| `C:\Factories\Banoon` | Retail / schools / contest engine |
-| `C:\Factories\Muqasa-jo` | Marketplace / auction **marketing** concept |
-| `C:\Factories\VStrata` | Calm B2B executive proposal tone |
+| `/tmp/rctc-synthetic/factories/example-irrigation` | Field / irrigation / human valve decision |
+| `/tmp/rctc-synthetic/factories/example-retail` | Retail / schools / contest engine |
+| `/tmp/rctc-synthetic/factories/example-marketplace-marketing` | Marketplace / auction **marketing** concept |
+| `/tmp/rctc-synthetic/factories/*VStrata` | Calm B2B executive proposal tone |
 
 ## Config (`lib/config.ts`)
 
@@ -56,5 +56,5 @@ PLC / Profinet demo lines are **not** the sales platform. Inject only when the i
 ## GitHub / Vercel defaults (portfolio)
 
 - GitHub user: `kazoya`
-- Vercel team: `muqasa` (`team_33SV2q7GqfsqIuQ9eJ9jfE1b`)
+- Vercel team: `your-vercel-team` (`YOUR_VERCEL_TEAM_ID`)
 - Project name: lowercase repo name

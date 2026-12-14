@@ -30,15 +30,15 @@ UPDATE-ZIP → SAFE FORWARD → THINK / EXECUTE / PROVE
 
 ```bash
 node bin/uz.js profiles
-node bin/uz.js cycle --profile web-project --root C:/my-project
-node bin/uz.js ingest C:/Downloads/improved.zip --profile web-project --root C:/my-project
+node bin/uz.js cycle --profile web-project --root /tmp/rctc-synthetic/my-project
+node bin/uz.js ingest /tmp/rctc-synthetic/Downloads/improved.zip --profile web-project --root /tmp/rctc-synthetic/my-project
 ```
 
 لريشة 360، الاستيعاب آمن افتراضياً:
 
 ```bash
-node bin/uz.js ingest C:/Downloads/IMPROVE
-node bin/uz.js ingest C:/Downloads/IMPROVE --apply
+node bin/uz.js ingest /tmp/rctc-synthetic/Downloads/IMPROVE
+node bin/uz.js ingest /tmp/rctc-synthetic/Downloads/IMPROVE --apply
 ```
 
 استخدم الأمر الثاني فقط بعد مراجعة أوقات النشر المقترحة.

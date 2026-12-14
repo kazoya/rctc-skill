@@ -1,6 +1,6 @@
 {
   "config": "baseline_minilm_rrf_holdout",
-  "dataset": "C:\\Belt\\APCA-SmartHelp\\backend\\data\\evaluation\\itb_retrieval_golden.jsonl",
+  "dataset": "/tmp/rctc-synthetic/belt/APCA-SmartHelp\\backend\\data\\evaluation\\itb_retrieval_golden.jsonl",
   "split": "holdout",
   "question_count": 20,
   "recall_at_1": 0.6471,

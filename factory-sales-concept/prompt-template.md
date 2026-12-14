@@ -13,14 +13,14 @@
 يكفي للبدء:
 
 1. رابط الموقع
-2. مجلد المشروع (أو الموافقة على `C:\Factories\{اسم-قصير}`)
+2. مجلد المشروع (أو الموافقة على `/tmp/rctc-synthetic/factories/*{اسم-قصير}`)
 3. عنوان/اسم العلامة إن لم يكن واضحاً من الصفحة
 
 الباقي يُستخرج أو يُسأل.
 
-## مثال معبّأ (بنون)
+## مثال معبّأ (تجزئة اصطناعية)
 
-- المجلد: `C:\Factories\Banoon` (مرجع أسلوب: `C:\almajjarra`)
+- المجلد: `/tmp/rctc-synthetic/factories/example-retail` (مرجع أسلوب: `/tmp/rctc-synthetic/factories/example-irrigation`)
 - الويب: `https://www.banoonkids.com`
 - تابع لـ: شركة دلتا للصناعات البلاستيكية
 - واتساب: `+962797440088`

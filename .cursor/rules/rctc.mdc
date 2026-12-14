@@ -42,7 +42,7 @@ ELSE:
 - `skip_obvious_components: true` — e.g. if user says "I'm a lawyer", don't ask Role
 - `show_component_analysis: false` — don't expose internal RCTC breakdown unless user asks
 - `skill_recommendations: true` at `recommendation_frequency: low` — extra skills only when clearly relevant
-- **Always** include complementary skill `logged-in-browser` (`C:\rctc-skill\logged-in-browser`). If the task uses a browser, Chrome, form, login, Playwright, CDP, or Claude in Chrome: read that skill before acting.
+- **Always** include complementary skill `logged-in-browser` (`.\logged-in-browser`). If the task uses a browser, Chrome, form, login, Playwright, CDP, or Claude in Chrome: read that skill before acting.
 
 ## Extended logic
 

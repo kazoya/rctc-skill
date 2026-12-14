@@ -1,20 +1,20 @@
 # Examples
 
-## 1) Muqasa-Jo style (marketplace marketing)
+## 1) Example Marketplace Marketing style (marketplace marketing)
 
 **Input:** auction / clearing product story + brand assets  
-**Output:** Arabic concept site explaining the product journey, trust, and CTA — **not** the live auction engine in `C:\muqasa`.  
-**Live craft target users cite:** [muqasa-jo.com](https://muqasa-jo.com)  
+**Output:** Arabic concept site explaining the product journey, trust, and CTA — **not** the live auction engine in `/tmp/rctc-synthetic/marketplace`.  
+**Live craft target users cite:** [example-marketplace.example](https://example-marketplace.example)  
 **Lesson:** marketing shell can look production-grade while core product stays elsewhere.
 
-## 2) Banoon Kids (factory / retail)
+## 2) Example Retail Kids (factory / retail)
 
 **Input:** `https://www.banoonkids.com` + WhatsApp + differentiator (schools contest, no preservatives)  
-**Path:** `C:\Factories\Banoon`  
+**Path:** `/tmp/rctc-synthetic/factories/example-retail`  
 **Engine:** contest / prize with human approval  
 **Lesson:** URL + differentiator is enough; parent company from About.
 
-## 3) Al-Majjarra (field / irrigation)
+## 3) Example Irrigation (field / irrigation)
 
 **Input:** fertilizer / irrigation public site  
 **Engine:** irrigation suggestion — valve stays human  

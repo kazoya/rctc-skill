@@ -1,6 +1,6 @@
 {
   "schema": "rctc.canonical-registry.v1",
-  "generated_at": "2026-11-11T09:54:46.962Z",
+  "generated_at": "2026-12-14T07:03:32.327Z",
   "generated_from": "git ls-files",
   "composition_law": "Reuse -> Compose -> Extend -> Generate New",
   "metrics": {
@@ -44,7 +44,7 @@
           "folder": "ai-portability-advisor",
           "kind": "primary_tree",
           "description_snippet": "Vendor-neutral AI architecture portability, recovery, and transition advisor. Six-layer assessment, lock-in and cost ana",
-          "content_sha256": "ba28d1aaa22af2eaebe7e1f70dabb03d8d85fb8ba0692a8ee1a13dcb21d68c16",
+          "content_sha256": "c7d50bed02b823d21a74d197bcd00c3490fde6cef026c20c0684573d6e33df6f",
           "pointer": false
         }
       ],
@@ -182,7 +182,7 @@
       "canonical_id": "belt-apca-smarthelp-cx",
       "kind": "canonical_capability",
       "title": "belt-apca-smarthelp-cx",
-      "description": "P1 APCA SmartHelp CX — Arabic WhatsApp agent, RAG (FastAPI), booking, handoff roadmap. Use for C:\\Belt\\APCA-SmartHelp, embeddings, /api/ask, pytest, and 90-day GTM constraints.",
+      "description": "P1 APCA SmartHelp CX — Arabic WhatsApp agent, RAG (FastAPI), booking, handoff roadmap. Use for /tmp/rctc-synthetic/belt/APCA-SmartHelp, embeddings, /api/ask, pytest, and 90-day GTM constraints.",
       "primary_installation_id": "belt-apca-smarthelp-cx::0",
       "installations": [
         {
@@ -190,8 +190,8 @@
           "path": "portfolio-commander/skills/belt-apca-smarthelp-cx/SKILL.md",
           "folder": "portfolio-commander/skills/belt-apca-smarthelp-cx",
           "kind": "nested_skill",
-          "description_snippet": "P1 APCA SmartHelp CX — Arabic WhatsApp agent, RAG (FastAPI), booking, handoff roadmap. Use for C:\\Belt\\APCA-SmartHelp, e",
-          "content_sha256": "cb5ceda17a1e559c7d5b077d1bd371876414b67a0847d8c1aa4cb99bfdfe7f99",
+          "description_snippet": "P1 APCA SmartHelp CX — Arabic WhatsApp agent, RAG (FastAPI), booking, handoff roadmap. Use for /tmp/rctc-synthetic/belt/",
+          "content_sha256": "f1b6778a5b9263a3513ed63c8b235cdc4c39b41358f955132007a22f975d6fc9",
           "pointer": false
         }
       ],
@@ -242,6 +242,27 @@
       "executable_default": "bitter-truth-delivery-audit/SKILL.md"
     },
     {
+      "canonical_id": "bug-bounty",
+      "kind": "canonical_capability",
+      "title": "bug-bounty",
+      "description": "Teach authorized vulnerability research methodology, safe lab practice, scope discipline, evidence collection, and responsible disclosure. Defensive education only — not an exploitation framework. Default: no network, no live targets, STOP/GAP on authorization uncertainty.",
+      "primary_installation_id": "bug-bounty::0",
+      "installations": [
+        {
+          "installation_id": "bug-bounty::0",
+          "path": "tracks/bug-bounty/SKILL.md",
+          "folder": "tracks/bug-bounty",
+          "kind": "nested_skill",
+          "description_snippet": "Teach authorized vulnerability research methodology, safe lab practice, scope discipline, evidence collection, and respo",
+          "content_sha256": "acff4cb9c79ca633855c4bf2c3b1a1c4b5c6da96d566773e9fef766b1083dfbb",
+          "pointer": false
+        }
+      ],
+      "installation_count": 1,
+      "ambiguity": "single",
+      "executable_default": "tracks/bug-bounty/SKILL.md"
+    },
+    {
       "canonical_id": "chatgpt-bridge-lane",
       "kind": "canonical_capability",
       "title": "chatgpt-bridge-lane",
@@ -254,7 +275,7 @@
           "folder": "chatgpt-bridge-lane",
           "kind": "primary_tree",
           "description_snippet": "Send one prompt across the local ChatGPT file bridge and wait until the reply is text, a JSON object, or an image. Use w",
-          "content_sha256": "e7d281a77f048e7bac327ffce2cb38bd8567cbe2746253dfe3243b49f03147b9",
+          "content_sha256": "2301f641951106fb40e27e62dab321add3ab8886151fc2226e7ca93e4d6a5225",
           "pointer": false
         }
       ],
@@ -317,7 +338,7 @@
           "folder": "continuous-improving",
           "kind": "primary_tree",
           "description_snippet": "Continuous Improving (CI) is an autonomous, self-driving execution and optimization OS for competitive AI hunting, compe",
-          "content_sha256": "9b1e4fcf6efbbc18f1523335e4d6b88f7f4e956ce41986094d20d738e41aec87",
+          "content_sha256": "722456d8bad0815dbff7eeeb60308d7d44aa623202d7f8ef4fd5e5d2e9bfdda3",
           "pointer": false
         }
       ],
@@ -401,7 +422,7 @@
           "folder": "dev-agora-skill",
           "kind": "primary_tree",
           "description_snippet": "Use this when marketing developers themselves, building a Stack Overflow–like learning/discussion hub for skills, or vir",
-          "content_sha256": "8e4d91f11bc5a5d8c4b8c930a7fa78daff50629100febc67757a09e1716fab98",
+          "content_sha256": "15efdd53167fc8603eb6ef9a90e733dcf2ff7874b700358563ea4229661c8dec",
           "pointer": false
         }
       ],
@@ -413,7 +434,7 @@
       "canonical_id": "digital-presence-factory",
       "kind": "canonical_capability",
       "title": "digital-presence-factory",
-      "description": "Reusable production DNA for digital presence sites — not one website template. From a small input (URL, name, GitHub, folder, short blurb) run discover → inspect → reason → design → build → verify → package → publish by composing existing RCTC skills (web-marketing builder, factory-sales-concept, safe-forward-execution, focused3, update-zip). Use when the user wants a portfolio, factory concept, company profile, product showcase, or delivery portal without inventing a new god-skill. Proving grounds: C:\\\\Suhib-AI-Delivery-Portfolio, factory-sales-concept refs, Project1/Master must stay first-class and unweakened.",
+      "description": "Reusable production DNA for digital presence sites — not one website template. From a small input (URL, name, GitHub, folder, short blurb) run discover → inspect → reason → design → build → verify → package → publish by composing existing RCTC skills (web-marketing builder, factory-sales-concept, safe-forward-execution, focused3, update-zip). Use when the user wants a portfolio, factory concept, company profile, product showcase, or delivery portal without inventing a new god-skill. Proving grounds use synthetic paths only (for example /tmp/rctc-synthetic/technical-delivery-portfolio); Project1/Master gates must stay first-class and unweakened.",
       "primary_installation_id": "digital-presence-factory::0",
       "installations": [
         {
@@ -422,7 +443,7 @@
           "folder": "digital-presence-factory",
           "kind": "primary_tree",
           "description_snippet": "Reusable production DNA for digital presence sites — not one website template. From a small input (URL, name, GitHub, fo",
-          "content_sha256": "0270a48da8048ae4cc2906aa10cb334afb40adc3d6ae2f9e495b38c3e141b451",
+          "content_sha256": "6ea68763b994a2a5897ecdb6e585a88ad5da8f4da63ca4cb03c689c954be96e1",
           "pointer": false
         }
       ],
@@ -494,27 +515,6 @@
       "executable_default": "ecc-harness/SKILL.md"
     },
     {
-      "canonical_id": "ethical-bugbounty-training",
-      "kind": "canonical_capability",
-      "title": "ethical-bugbounty-training",
-      "description": "Teach authorized vulnerability research methodology, safe lab practice, scope discipline, evidence collection, and responsible disclosure. Defensive education only — not an exploitation framework. Default: no network, no live targets, STOP/GAP on authorization uncertainty.",
-      "primary_installation_id": "ethical-bugbounty-training::0",
-      "installations": [
-        {
-          "installation_id": "ethical-bugbounty-training::0",
-          "path": "tracks/bug-bounty/SKILL.md",
-          "folder": "tracks/bug-bounty",
-          "kind": "nested_skill",
-          "description_snippet": "Teach authorized vulnerability research methodology, safe lab practice, scope discipline, evidence collection, and respo",
-          "content_sha256": "23e224b4c59ec5f686a8f4aaccc49837d9fe585eb056a21bd8c2ce8af933b952",
-          "pointer": false
-        }
-      ],
-      "installation_count": 1,
-      "ambiguity": "single",
-      "executable_default": "tracks/bug-bounty/SKILL.md"
-    },
-    {
       "canonical_id": "evidence-before-claim",
       "kind": "canonical_capability",
       "title": "evidence-before-claim",
@@ -548,7 +548,7 @@
       "canonical_id": "factory-sales-concept",
       "kind": "canonical_capability",
       "title": "factory-sales-concept",
-      "description": "Builds an Arabic RTL Next.js digital-concept platform for a factory or manufacturer after inspecting their public website: sales-call copy, WhatsApp QR, human-in-the-loop automation, GitHub repo, and Vercel deploy. Same production pattern as Al-Majjarra and Banoon Kids. Use when starting a factory project under C:\\Factories, C:\\almajjarra, C:\\NoorPlasticFactory, or when the user says مصنع, تصور رقمي, مدير المبيعات, factory-sales-concept, or pastes the factory intake prompt.",
+      "description": "Builds an Arabic RTL Next.js digital-concept platform for a factory or manufacturer after inspecting their public website: sales-call copy, WhatsApp QR, human-in-the-loop automation, GitHub repo, and Vercel deploy. Same production pattern as Example Irrigation and Example Retail Kids. Use when starting a factory project under /tmp/rctc-synthetic/factories (for example example-irrigation or example-plastics), or when the user says مصنع, تصور رقمي, مدير المبيعات, factory-sales-concept, or pastes the factory intake prompt.",
       "primary_installation_id": "factory-sales-concept::0",
       "installations": [
         {
@@ -557,7 +557,7 @@
           "folder": "factory-sales-concept",
           "kind": "primary_tree",
           "description_snippet": "Builds an Arabic RTL Next.js digital-concept platform for a factory or manufacturer after inspecting their public websit",
-          "content_sha256": "f4fa2b2a0ba1440d74dd26afb433e745bbe3491f7dde942f6e420cd5a1b454c1",
+          "content_sha256": "cdf22288fb884518355e4f8d49b7b9aeac913c7f3367a07061d4e3ae15cd96e5",
           "pointer": false
         }
       ],
@@ -611,7 +611,7 @@
       "canonical_id": "focused3-agentic-phases",
       "kind": "canonical_capability",
       "title": "focused3-agentic-phases",
-      "description": "focused3AgenticPhases is a 3-phase agentic engineering OS (THINK → EXECUTE → PROVE) with specialized builders, expert supervision, independent verification, and hard evidence. Use when implementing, reviewing, or sequencing production work; when the user says focused3AgenticPhases, agentic cell, THINK EXECUTE PROVE, or NextScaffold; and for OmniAgent / C:\\airealpro\\chatbase engineering. Do not use for copy edits, status questions, or dumping large unscoped code.",
+      "description": "focused3AgenticPhases is a 3-phase agentic engineering OS (THINK → EXECUTE → PROVE) with specialized builders, expert supervision, independent verification, and hard evidence. Use when implementing, reviewing, or sequencing production work; when the user says focused3AgenticPhases, agentic cell, THINK EXECUTE PROVE, or NextScaffold; and for OmniAgent-style chat-agent workspaces. Do not use for copy edits, status questions, or dumping large unscoped code.",
       "primary_installation_id": "focused3-agentic-phases::0",
       "installations": [
         {
@@ -620,7 +620,7 @@
           "folder": "focused3-agentic-phases",
           "kind": "primary_tree",
           "description_snippet": "focused3AgenticPhases is a 3-phase agentic engineering OS (THINK → EXECUTE → PROVE) with specialized builders, expert su",
-          "content_sha256": "d244c1c5ae7efeb682cff43319f444c86b3abcd4fd294d955db584f273395dfd",
+          "content_sha256": "6c16ff1de64c699bedfc9988bce6da939e957cdfdb7bc116f9bf98b69152c62c",
           "pointer": false
         },
         {
@@ -818,13 +818,34 @@
           "folder": "logged-in-browser",
           "kind": "primary_tree",
           "description_snippet": "Drives the operator's already-logged-in Chrome window (same cookie jar as the visible tab). Diagnoses Playwright/CDP ori",
-          "content_sha256": "ce26d99820adbf8fc6a9cbcb773b525f4fd2f1682d64e1c30e65638bd8b6ea44",
+          "content_sha256": "dbba314f9a7fba6f1b849c843d8341221af2123dcd6dea7ca50c5d46947763e7",
           "pointer": false
         }
       ],
       "installation_count": 1,
       "ambiguity": "single",
       "executable_default": "logged-in-browser/SKILL.md"
+    },
+    {
+      "canonical_id": "marketplace-maintenance",
+      "kind": "canonical_capability",
+      "title": "marketplace-maintenance",
+      "description": "Marketplace P4 — site up, critical fixes, backups only. No new auction/marketplace features without paying client. Use for /tmp/rctc-synthetic/marketplace maintenance and hotfixes.",
+      "primary_installation_id": "marketplace-maintenance::0",
+      "installations": [
+        {
+          "installation_id": "marketplace-maintenance::0",
+          "path": "portfolio-commander/skills/marketplace-maintenance/SKILL.md",
+          "folder": "portfolio-commander/skills/marketplace-maintenance",
+          "kind": "nested_skill",
+          "description_snippet": "Marketplace P4 — site up, critical fixes, backups only. No new auction/marketplace features without paying client. Use f",
+          "content_sha256": "2f2816647cbac814934eccdd6c4cdbf8649f3878cf463b0c68163f0deeb1d694",
+          "pointer": false
+        }
+      ],
+      "installation_count": 1,
+      "ambiguity": "single",
+      "executable_default": "portfolio-commander/skills/marketplace-maintenance/SKILL.md"
     },
     {
       "canonical_id": "master-brain",
@@ -839,34 +860,13 @@
           "folder": "master-brain/skills/master-brain",
           "kind": "nested_skill",
           "description_snippet": "Operate the Master Brain portfolio platform (منصة ماستر برين) from Claude Code / Claude Desktop: read a project's engine",
-          "content_sha256": "64b5059d76e82ec13c3dabacf9207f930dfdd540472946fd6fc2750a6d39fd44",
+          "content_sha256": "c91c47a194a2089d0ec23eed388de8cf4a96c1345c5a23934a74993fd70f491c",
           "pointer": false
         }
       ],
       "installation_count": 1,
       "ambiguity": "single",
       "executable_default": "master-brain/skills/master-brain/SKILL.md"
-    },
-    {
-      "canonical_id": "muqasa-maintenance",
-      "kind": "canonical_capability",
-      "title": "muqasa-maintenance",
-      "description": "Muqasa P4 — site up, critical fixes, backups only. No new auction/marketplace features without paying client. Use for C:\\muqasa maintenance and hotfixes.",
-      "primary_installation_id": "muqasa-maintenance::0",
-      "installations": [
-        {
-          "installation_id": "muqasa-maintenance::0",
-          "path": "portfolio-commander/skills/muqasa-maintenance/SKILL.md",
-          "folder": "portfolio-commander/skills/muqasa-maintenance",
-          "kind": "nested_skill",
-          "description_snippet": "Muqasa P4 — site up, critical fixes, backups only. No new auction/marketplace features without paying client. Use for C:",
-          "content_sha256": "19902400e46bee3e732547c62706b3ddbb8d575d8e9c1f63282992190c8e4c8d",
-          "pointer": false
-        }
-      ],
-      "installation_count": 1,
-      "ambiguity": "single",
-      "executable_default": "portfolio-commander/skills/muqasa-maintenance/SKILL.md"
     },
     {
       "canonical_id": "observability-starter",
@@ -1007,7 +1007,7 @@
           "folder": "master-brain/skills/vendor/portfolio-commander",
           "kind": "vendored_copy",
           "description_snippet": "Portfolio Commander — scan all Cursor workspace projects, maintain projects-registry.xml (active/dormant, last modified,",
-          "content_sha256": "4e4d8b3ea0011e9cca547857748ed8c287875f36c928d7982cb4e93fba421ba2",
+          "content_sha256": "1f7eb9ff13560d1bf93406afc76f31db5f295cc9f6eaa25656b44b3ce9ecdf8f",
           "pointer": false
         },
         {
@@ -1016,7 +1016,7 @@
           "folder": "portfolio-commander/skill",
           "kind": "nested_skill",
           "description_snippet": "Portfolio Commander — scan all Cursor workspace projects, maintain projects-registry.xml (active/dormant, last modified,",
-          "content_sha256": "d4e169c09d5af3fe924eec3e3b440d9f9281e58f714a707a77428be3d529cce6",
+          "content_sha256": "d845cada3b0b153cedc3bfa5e530247b24640cf739838c3b3d31227561728e58",
           "pointer": false
         }
       ],
@@ -1037,7 +1037,7 @@
           "folder": "portfolio-commander/skills/portfolio-skills-router",
           "kind": "nested_skill",
           "description_snippet": "Routes Cursor Agent Skills to the active portfolio project. Read project-skills-map.yaml, respect Portfolio Commander pr",
-          "content_sha256": "0d887c2971d5c277da6339987745d2c3da9ccc4c0570b6f3655f0dc980fbcf3b",
+          "content_sha256": "05eca4c6f601411770f50141357694e45dd1b1e696b6668b1303a9413112a6af",
           "pointer": false
         }
       ],
@@ -1088,19 +1088,19 @@
       "executable_default": "prize-hunt-skill-fit/SKILL.md"
     },
     {
-      "canonical_id": "projects-connector",
+      "canonical_id": "projectsconnector",
       "kind": "canonical_capability",
-      "title": "projects-connector",
-      "description": "Connects Cursor portfolio projects without merging repos: Factories sales concepts, Belt WhatsApp, Muqasa auctions, RCTC, and continuous improving. Use when the user mixes project paths, sends a prompt in one repo meant for another, asks for Mashareena / ربط المشاريع / projectsConnector, or needs GitHub+Vercel routing across C:\\Factories, C:\\Belt, C:\\muqasa, C:\\rctc-skill.",
-      "primary_installation_id": "projects-connector::0",
+      "title": "projectsConnector",
+      "description": "Connects Cursor portfolio projects without merging repos: factory sales concepts, Belt WhatsApp, marketplace auctions, RCTC, and continuous improving. Use when the user mixes project paths, sends a prompt in one repo meant for another, asks for Mashareena / ربط المشاريع / projectsConnector, or needs GitHub+Vercel routing across /tmp/rctc-synthetic/factories, /tmp/rctc-synthetic/belt, /tmp/rctc-synthetic/marketplace, and this repo.",
+      "primary_installation_id": "projectsconnector::0",
       "installations": [
         {
-          "installation_id": "projects-connector::0",
+          "installation_id": "projectsconnector::0",
           "path": "projectsConnector/SKILL.md",
           "folder": "projectsConnector",
           "kind": "primary_tree",
-          "description_snippet": "Connects Cursor portfolio projects without merging repos: Factories sales concepts, Belt WhatsApp, Muqasa auctions, RCTC",
-          "content_sha256": "fedbd9a0f927bd47e56845bde83025b4e060f0908e73b6330637b7374027a0ed",
+          "description_snippet": "Connects Cursor portfolio projects without merging repos: factory sales concepts, Belt WhatsApp, marketplace auctions, R",
+          "content_sha256": "0252b49f404ab7071c52b08865b41b14e92c703de600e4a46766802216939e2e",
           "pointer": false
         }
       ],
@@ -1361,7 +1361,7 @@
           "folder": "master-brain/skills/start-skill",
           "kind": "nested_skill",
           "description_snippet": "مهارة البدء (Start Skill) — turns a scattered set of chats/sessions and side-projects into ONE tracked portfolio: a fold",
-          "content_sha256": "e5c5182230acab18c75a911a571561b005ef270360332358d3cb819bb8cc14b3",
+          "content_sha256": "16ba589e09bea78a18584b7ba0aaeed589147e45765dac7d99cc09a07eb8b8fb",
           "pointer": false
         },
         {
@@ -1370,7 +1370,7 @@
           "folder": "start-skill",
           "kind": "primary_tree",
           "description_snippet": "مهارة البدء (Start Skill) — turns a scattered set of chats/sessions and side-projects into ONE tracked portfolio: a fold",
-          "content_sha256": "0ca1835cfea9ebe78a211eeb3f6a5e8336f412c2ebf580296763c005ea281aac",
+          "content_sha256": "382336f17fcac51a1f7ec2f3f8f451167b7251f5630f6373123935cdcc5660b8",
           "pointer": false
         }
       ],
@@ -1475,7 +1475,7 @@
           "folder": "update-zip-skill",
           "kind": "primary_tree",
           "description_snippet": "Package measured project evidence and constraints into a reviewable ZIP for an external AI consultant, then inspect the ",
-          "content_sha256": "8f92e7995616da9b3322f32a532e449d73f31c48f99ccc207896570bf40f15eb",
+          "content_sha256": "c78642ab6288fb4caaf501dbbee08d4b5c969eee4e7ccdbaa439d410384f7f91",
           "pointer": false
         }
       ],
@@ -1487,7 +1487,7 @@
       "canonical_id": "web-marketing-and-personal-builder-super-skill",
       "kind": "canonical_capability",
       "title": "web-marketing-and-personal-builder-super-skill",
-      "description": "Super-skill that builds a professional Arabic/RTL (or bilingual) marketing website from minimal info about a person, company, or factory — including ops improvement and automation concepts — then ships GitHub + Vercel with near-zero handholding. Pairs with safe-forward-execution and focused3-agentic-phases. Use when the user says موقع تسويقي, تصور رقمي, مصنع, personal site, brand site, muqasa-jo style, web-marketing-and-personal-builder, or pastes only a URL / short bio.",
+      "description": "Super-skill that builds a professional Arabic/RTL (or bilingual) marketing website from minimal info about a person, company, or factory — including ops improvement and automation concepts — then ships GitHub + Vercel with near-zero handholding. Pairs with safe-forward-execution and focused3-agentic-phases. Use when the user says موقع تسويقي, تصور رقمي, مصنع, personal site, brand site, example-marketplace-marketing style, web-marketing-and-personal-builder, or pastes only a URL / short bio.",
       "primary_installation_id": "web-marketing-and-personal-builder-super-skill::0",
       "installations": [
         {
@@ -1496,7 +1496,7 @@
           "folder": "web_marketing_and_personal-builder-super-skill",
           "kind": "primary_tree",
           "description_snippet": "Super-skill that builds a professional Arabic/RTL (or bilingual) marketing website from minimal info about a person, com",
-          "content_sha256": "2c23a704008d55eb31bc09ee9e116eb192d6fa7ad3df0ef6b2beff806ec18ebb",
+          "content_sha256": "99aaae01d2ec63bb59776fee2a06453c8ae5d93c4dfb9d4bd1a727219b3581b7",
           "pointer": false
         }
       ],
@@ -1538,7 +1538,7 @@
           "folder": "wehm",
           "kind": "primary_tree",
           "description_snippet": "Teach what ethical hacking means through authorization-first cybersecurity learning, safe labs, threat modeling, secure-",
-          "content_sha256": "5c3bde2ca0a620b0b578fd1dc98dd1d429441666bc7e08be825f17a8ca525863",
+          "content_sha256": "a18d4870da95f87a70f5ef270269e027aaaccfb1539bd2a3ea9365b89c548b27",
           "pointer": false
         }
       ],

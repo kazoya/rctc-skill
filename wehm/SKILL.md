@@ -22,7 +22,7 @@ Before active testing, classify the target:
 3. **Third-party bug-bounty asset** — require exact in-scope asset, current program policy, permitted test class, account/data restrictions, rate limits, and disclosure channel.
 4. **Unclear or unsupported authorization** — STOP; use a local equivalent.
 
-When inside `kazoya/rctc-skill`, reuse `tracks/bug-bounty/scope-guard/` and `SAFETY_MODEL.md`. Do not replace them with a weaker text-only check.
+When inside `kazoya/rctc-skill`, reuse `tracks/bug-bounty/scope-guard/` and [SAFETY_MODEL.md](../tracks/bug-bounty/SAFETY_MODEL.md). Do not replace them with a weaker text-only check.
 
 ## Layer selection
 
