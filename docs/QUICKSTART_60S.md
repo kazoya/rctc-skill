@@ -1,6 +1,6 @@
 # 60-second quickstart — RCTC starter
 
-Prove the tree works before you install everything.
+Prove the tree works before you install everything. Terminal recording of the same two commands: [docs/media/demo.gif](media/demo.gif).
 
 ## 1. Clone
 

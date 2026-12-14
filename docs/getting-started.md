@@ -14,9 +14,11 @@ A Claude setup that:
 ## Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/kazoya/rctc-skill.git
+git clone --depth 1 https://github.com/kazoya/rctc-skill.git
 cd rctc-skill
 ```
+
+Fastest proof the tree works: [QUICKSTART_60S.md](QUICKSTART_60S.md) (`npm run install:starter` then the plan-only factory CLI). Arabic hand-build course first (optional): [build-your-own-agent-ar](https://github.com/kazoya/build-your-own-agent-ar).
 
 ---
 
