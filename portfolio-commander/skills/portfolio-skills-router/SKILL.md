@@ -25,7 +25,7 @@ python "%USERPROFILE%\.cursor\portfolio\scripts\install_project_skills.py"
 Or from the OSS repo:
 
 ```powershell
-python "C:\rctc-skill\portfolio-commander\scripts\install_project_skills.py"
+python ".\portfolio-commander\scripts\install_project_skills.py"
 ```
 
 This copies skill folders into each project's `.cursor/skills/` (Cursor Agent Skills standard).
@@ -38,7 +38,7 @@ This copies skill folders into each project's `.cursor/skills/` (Cursor Agent Sk
 4. Do **not** apply dormant-project skills for feature work unless the user explicitly overrides.
 5. **P1 Belt:** prefer `belt-apca-smarthelp-cx`, `belt-gateway-php`, `bitter-truth-delivery-audit`, `ai-portability-advisor`.
 6. **RCTC prompts:** `rctc-method` on `rctc-skill` repo; global rule may still apply via `.cursor/rules/rctc.mdc`.
-7. **Factories:** `/factory-sales-concept` on `C:\Factories`, `C:\almajjarra`, `C:\Factories\Banoon`, `C:\NoorPlasticFactory` — inspect the public site, ask for missing WhatsApp/parent/differentiator, then seed the Arabic sales platform + GitHub + Vercel.
+7. **Factories:** `/factory-sales-concept` on `/tmp/rctc-synthetic/factories/*`, `/tmp/rctc-synthetic/factories/example-irrigation`, `/tmp/rctc-synthetic/factories/example-retail`, `/tmp/rctc-synthetic/factories/example-plastics` — inspect the public site, ask for missing WhatsApp/parent/differentiator, then seed the Arabic sales platform + GitHub + Vercel.
 
 ## Manual invoke
 

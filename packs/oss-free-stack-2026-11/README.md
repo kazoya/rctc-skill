@@ -1,6 +1,6 @@
 # OSS Free Stack — November 2026
 
-Agent skills distilled from the open-source GitHub picks reviewed on **11 Nov 2026** (`C:\new_tech\files\11-11-2026`). These skills do **not** install the upstream tools. They teach agents when to open which catalog, what to record, and which portfolio gates apply.
+Agent skills distilled from the open-source GitHub picks reviewed on **11 Nov 2026** (`/tmp/rctc-synthetic/new_tech/files/11-11-2026`). These skills do **not** install the upstream tools. They teach agents when to open which catalog, what to record, and which portfolio gates apply.
 
 ## Skills in this pack
 

@@ -17,12 +17,12 @@ Set Shell "bash"
 Set FontSize 20
 Set FontFamily "DejaVu Sans Mono"
 Set Width 1100
-Set Height 640
-Set Padding 14
+Set Height 560
+Set Padding 12
 Set Theme "Catppuccin Mocha"
-Set TypingSpeed 32ms
-Set PlaybackSpeed 1.2
-Set Framerate 16
+Set TypingSpeed 28ms
+Set PlaybackSpeed 1.45
+Set Framerate 14
 Set WindowBar Colorful
 Set BorderRadius 8
 
@@ -30,26 +30,21 @@ Set BorderRadius 8
 Hide
 Type "export PS1='$ ' PROMPT_COMMAND=; cd /tmp && rm -rf rctc-skill-demo && git clone --depth 1 https://github.com/kazoya/rctc-skill.git rctc-skill-demo && cd rctc-skill-demo && clear"
 Enter
-Sleep 2.5s
+Sleep 2s
 Show
 
 Type "npm run install:starter"
 Enter
-Sleep 2.8s
+Sleep 2s
 
-# Clear between commands without showing "clear" in the GIF
 Hide
 Type "clear"
 Enter
-Sleep 300ms
+Sleep 250ms
 Show
 
 Type "node digital-presence-factory/cli.js --type personal --source ."
 Enter
-Sleep 1.2s
-# Hold briefly near the top of the plan, then let the rest land
-Sleep 1.5s
-ScrollUp 18
-Sleep 1.6s
-ScrollDown 18
+# Brief hold near the start of the plan, then settle on the Plan-ready footer
+Sleep 1.4s
 Sleep 1.2s

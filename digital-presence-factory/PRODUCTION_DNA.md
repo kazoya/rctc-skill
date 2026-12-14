@@ -7,7 +7,7 @@
 - Honesty: demo badge, no invented capacity/export/awards
 - Ship path: local build → GitHub → Vercel after green build
 
-## From Suhib AI Delivery Portfolio
+## From technical delivery portfolio
 - Single source of truth data file (`data/portfolio.ts` pattern)
 - Acceptance gate: verify + a11y + performance bar before claim “live”
 - update-zip consult/ingest on a branch — not silent main writes

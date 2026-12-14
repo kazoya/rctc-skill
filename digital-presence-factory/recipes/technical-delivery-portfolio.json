@@ -1,10 +1,10 @@
 {
   "id": "technical-delivery-portfolio",
-  "output": "Technical delivery portfolio (Suhib DNA)",
+  "output": "Technical delivery portfolio (technical delivery DNA)",
   "inputs": [
     "owner identity",
     "projects evidence folder or Master Brain export",
-    "optional existing C:\\\\Suhib-AI-Delivery-Portfolio"
+    "optional existing /tmp/rctc-synthetic/technical-delivery-portfolio"
   ],
   "compose": [
     "web-marketing-and-personal-builder-super-skill",
@@ -16,6 +16,6 @@
     "npm run verify when present",
     "no invented numbers"
   ],
-  "proving_ground": "C:\\\\Suhib-AI-Delivery-Portfolio",
+  "proving_ground": "/tmp/rctc-synthetic/technical-delivery-portfolio",
   "notes": "Single data source; public pages must stay secret-free."
 }

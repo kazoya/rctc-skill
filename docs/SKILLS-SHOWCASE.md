@@ -6,7 +6,7 @@
 
 ## هل تعلم؟
 
-> **هل تعلم أنك من خلال [Web Marketing & Personal Builder](../web_marketing_and_personal-builder-super-skill/) وقليل من الإعدادات تستطيع إنشاء موقع بمستوى حرفي قريب من [muqasa-jo.com](https://muqasa-jo.com)، مع أقل قدر ممكن من التدخل—خصوصاً عندما تستخدم معها [Safe Forward Execution](../safe-forward-execution/)؟**
+> **هل تعلم أنك من خلال [Web Marketing & Personal Builder](../web_marketing_and_personal-builder-super-skill/) وقليل من الإعدادات تستطيع إنشاء موقع بمستوى حرفي قريب من [example-marketplace.example](https://example-marketplace.example)، مع أقل قدر ممكن من التدخل—خصوصاً عندما تستخدم معها [Safe Forward Execution](../safe-forward-execution/)؟**
 
 المقصود ليس وعداً سحرياً أو ضماناً لنتيجة تجارية؛ بل مسار هندسي يقلل الأسئلة غير الضرورية، يحافظ على حدود الصلاحية، وينقل المشروع من الفكرة إلى بناء واختبار ودليل.
 

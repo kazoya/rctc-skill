@@ -13,7 +13,7 @@ def test_arabic_normalization_preserves_meaning_variants():
 def test_safe_filename_and_traversal():
     assert ".." not in safe_filename("../etc/passwd.pdf")
     assert is_path_traversal("../secret")
-    assert is_path_traversal("C:/Windows/x")
+    assert is_path_traversal("/tmp/rctc-synthetic/Windows/x")
     assert not is_path_traversal("topics/a.md")
     assert looks_like_pdf(b"%PDF-1.7....")
     assert not looks_like_pdf(b"PK\x03\x04")

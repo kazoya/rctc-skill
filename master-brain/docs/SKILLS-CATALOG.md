@@ -14,7 +14,7 @@ Researched while building Master Brain. Status: **installed** = bundled/applied 
 | start-skill | this package | MIT | installed | kickoff protocol for any portfolio |
 | master-brain | this package | MIT | installed | operating rules for the platform |
 | web-marketing-and-personal-builder-super-skill | https://github.com/kazoya/rctc-skill/tree/master/web_marketing_and_personal-builder-super-skill | MIT | installed | URL/bio → professional marketing / factory concept site → GitHub + Vercel; pairs with safe-forward-execution; sub-routes factory-sales-concept + ui-ux-pro-max + WhatsApp QR |
-| factory-sales-concept | https://github.com/kazoya/rctc-skill/tree/master/factory-sales-concept | MIT | installed | manufacturer Arabic RTL sales-concept platforms (Al-Majjarra / Banoon pattern) |
+| factory-sales-concept | https://github.com/kazoya/rctc-skill/tree/master/factory-sales-concept | MIT | installed | manufacturer Arabic RTL sales-concept platforms (Example Irrigation / Example Retail pattern) |
 
 ## Recommended (install on demand)
 

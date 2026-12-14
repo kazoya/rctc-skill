@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-11T09:54:46.962Z",
+  "generated_at": "2026-12-14T07:03:32.327Z",
   "tracked_skill_count": 77,
   "canonical_capability_count": 72,
   "installation_count": 77,
@@ -27,20 +27,6 @@
       "folder": "skill",
       "normalized_name": "portfolio-commander",
       "normalized_folder": "skill"
-    },
-    {
-      "path": "projectsConnector/SKILL.md",
-      "frontmatter_name": "projects-connector",
-      "folder": "projectsConnector",
-      "normalized_name": "projects-connector",
-      "normalized_folder": "projectsconnector"
-    },
-    {
-      "path": "tracks/bug-bounty/SKILL.md",
-      "frontmatter_name": "ethical-bugbounty-training",
-      "folder": "bug-bounty",
-      "normalized_name": "ethical-bugbounty-training",
-      "normalized_folder": "bug-bounty"
     }
   ],
   "unexpected_tracked_outputs": [],

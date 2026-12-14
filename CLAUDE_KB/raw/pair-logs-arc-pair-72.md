@@ -11,7 +11,7 @@
 
 ```text
 TRACK: ARC-AGI-3 ظ¤ offline only. NO Kaggle submit, NO network calls in tests.
-REPO: C:\ArabBank\arc_prize_2026
+REPO: /tmp/rctc-synthetic/ArabBank/arc_prize_2026
 
 GOAL: make hybrid arm selection a deterministic total order on the run record itself,
 so neither wall-clock speed nor list position can decide which arm represents a game.

@@ -16,8 +16,8 @@ description: >
 
 ## Viral loop (أقل تكلفة)
 1. **Skill-first content:** كل مهارة في `rctc-skill` = قصة قصيرة + مثال قبل/بعد + رابط GitHub.
-2. **Proof posts:** لقطات «Dry Run آمن» و«حارس موافقات» من مشاريع حقيقية (Project1 / Muqasa) بلا أسرار.
-3. **Cross-link:** Master (`C:\master`) ↔ RCTC ↔ Continuous Improving ↔ Update-Zip.
+2. **Proof posts:** لقطات «Dry Run آمن» و«حارس موافقات» من مشاريع حقيقية (Project1 / Example Marketplace) بلا أسرار.
+3. **Cross-link:** Master (`/tmp/rctc-synthetic/master`) ↔ RCTC ↔ Continuous Improving ↔ Update-Zip.
 4. **CTA always visible:**
    - https://buymeacoffee.com/Asrawi612
    - PayPal: innervision2016@gmail.com

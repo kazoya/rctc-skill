@@ -43,7 +43,7 @@ If unavailable: fall back to [reference.md](reference.md) + brand logo colors.
 
 Path in this repo: `../factory-sales-concept/`
 
-Invoke `/factory-sales-concept` when the target is a manufacturer and the workspace is under Factories / Al-Majjarra / Banoon patterns.
+Invoke `/factory-sales-concept` when the target is a manufacturer and the workspace is under Factories / Example Irrigation / Example Retail patterns.
 
 The super-skill still owns: routing, multi-agent, Vercel setup narrative, personal-brand modes.
 
@@ -88,7 +88,7 @@ Config helpers typically live in `lib/config.ts`: `getDeveloperWhatsAppUrl()`, `
 
 | Skill | Use |
 |-------|-----|
-| `projects-connector` | Correct disk root; Factories vs Belt vs Muqasa |
+| `projects-connector` | Correct disk root; Factories vs Belt vs Example Marketplace |
 | `portfolio-skills-router` | Which skills install where |
 | `portfolio-commander` | Priority / dormant |
 
@@ -113,7 +113,7 @@ Prefer public fetch/browser for factory marketing sites. Do not scrape LinkedIn 
 
 ## 8) Recommendation order (for RCTC recommender)
 
-When user signals: موقع، مصنع، تصور، personal brand، Vercel، muqasa-jo:
+When user signals: موقع، مصنع، تصور، personal brand، Vercel، example-marketplace-marketing:
 
 1. Recommend **this super-skill**
 2. Mention pairing with **safe-forward-execution**

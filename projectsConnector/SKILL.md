@@ -1,11 +1,12 @@
 ---
-name: projects-connector
+name: projectsConnector
 description: >
-  Connects Cursor portfolio projects without merging repos: Factories sales
-  concepts, Belt WhatsApp, Muqasa auctions, RCTC, and continuous improving.
+  Connects Cursor portfolio projects without merging repos: factory sales
+  concepts, Belt WhatsApp, marketplace auctions, RCTC, and continuous improving.
   Use when the user mixes project paths, sends a prompt in one repo meant for
   another, asks for Mashareena / ربط المشاريع / projectsConnector, or needs
-  GitHub+Vercel routing across C:\Factories, C:\Belt, C:\muqasa, C:\rctc-skill.
+  GitHub+Vercel routing across /tmp/rctc-synthetic/factories, /tmp/rctc-synthetic/belt,
+  /tmp/rctc-synthetic/marketplace, and this repo.
 ---
 
 # projectsConnector — موصّل المشاريع
@@ -21,16 +22,16 @@ description: >
 
 | مسار | دور | لا تخلط مع |
 |------|-----|-------------|
-| `C:\Belt` | P1 واتساب/حجز/handoff | تصور مصنع |
-| `C:\Factories\*` | تصور مبيعات عربي للمصانع | نظام تشغيل حي |
-| `C:\almajjarra` | مرجع ري/أسمدة | بنون |
-| `C:\Factories\Banoon` | مرجع أطفال/مسابقة | خط PLC |
-| `C:\muqasa` | P4 منتج مزاد حي | مجلد التسويق |
-| `C:\Factories\Muqasa-jo` | تسويق المقاسة بنفس أسلوب المصانع | `C:\muqasa` و`C:\muqasa-jo` (نسخة احتياطية) |
-| `C:\rctc-skill` | RCTC + Commander + المهارات | بيانات السجل الحقيقية |
+| `/tmp/rctc-synthetic/belt` | P1 واتساب/حجز/handoff | تصور مصنع |
+| `/tmp/rctc-synthetic/factories/**` | تصور مبيعات عربي للمصانع | نظام تشغيل حي |
+| `/tmp/rctc-synthetic/factories/example-irrigation` | مرجع ري/أسمدة | مثال تجزئة |
+| `/tmp/rctc-synthetic/factories/example-retail` | مرجع أطفال/مسابقة | خط PLC |
+| `/tmp/rctc-synthetic/marketplace` | P4 منتج مزاد حي | مجلد التسويق |
+| `/tmp/rctc-synthetic/factories/example-marketplace-marketing` | تسويق المقاسة بنفس أسلوب المصانع | `/tmp/rctc-synthetic/marketplace` و`/tmp/rctc-synthetic/marketplace-marketing` (نسخة احتياطية) |
+| `.` | RCTC + Commander + المهارات | بيانات السجل الحقيقية |
 
 `lifecycle=dormant` أو `role=backup` → لا تطوير إلا بطلب صريح.  
-Muqasa P4: صيانة حرجة في `C:\muqasa` فقط. غلاف تسويقي جديد في `C:\Factories\Muqasa-jo` استثناء إذا طلب المستخدم ذلك صراحة.
+Marketplace P4: صيانة حرجة في `/tmp/rctc-synthetic/marketplace` فقط. غلاف تسويقي جديد في `/tmp/rctc-synthetic/factories/example-marketplace-marketing` استثناء إذا طلب المستخدم ذلك صراحة.
 
 ## 2) RCTC قبل التنفيذ
 
@@ -39,7 +40,7 @@ Muqasa P4: صيانة حرجة في `C:\muqasa` فقط. غلاف تسويقي ج
 | إن قال المستخدم | افترض |
 |-----------------|--------|
 | مصنع + رابط موقع | `/factory-sales-concept` |
-| مزاد / مقاصة / تقييم ذكي | تسويق في Factories أو صيانة في `C:\muqasa` حسب المجلد المذكور |
+| مزاد / مقاصة / تقييم ذكي | تسويق في Factories أو صيانة في `/tmp/rctc-synthetic/marketplace` حسب المجلد المذكور |
 | واتساب/حجز | Belt أولاً |
 | تحسين مستمر / حلقة | `/continuous-improving` مع بوابات بشرية فقط عند إنفاق حقيقي |
 
@@ -53,16 +54,16 @@ INSPECT REGISTRY → NAME THE INTENDED PROJECT → PICK SKILL → SMALLEST SLICE
 
 1. سمِّ المشروع المقصود والمسار.
 2. لا تكتب في المجلد الخطأ.
-3. اذكر الرابط الخفي (واتساب Belt، أسلوب بنون، فريق فيرسيل muqasa) دون نسخ بيانات عميل.
+3. اذكر الرابط الخفي (واتساب Belt، أسلوب مثال التجزئة، فريق فيرسيل your-vercel-team) دون نسخ بيانات عميل.
 
 ## 4) كيف يبدو «مشروع متكامل»
 
 ليس monorepo واحداً. التكامل التشغيلي:
 
-1. التصور في `C:\Factories\{slug}` يقنع صاحب القرار اليوم.
+1. التصور في `/tmp/rctc-synthetic/factories/{slug}` يقنع صاحب القرار اليوم.
 2. المنتج الحي (إن وُجد) يبقى في مساره الكانوني.
 3. Belt يلتقط القناة لاحقاً بعد اعتماد P1.
-4. GitHub `kazoya` + فيرسيل فريق `muqasa` (`team_33SV2q7GqfsqIuQ9eJ9jfE1b`).
+4. GitHub `kazoya` + فيرسيل فريق `your-vercel-team` (`YOUR_VERCEL_TEAM_ID`).
 5. قرار السعر/الجائزة/التقييم/فتح الصمام يبقى بشرياً.
 
 ## 5) مصنع ذكي (عرض 4.0) ≠ منصة مبيعات
@@ -75,7 +76,7 @@ INSPECT REGISTRY → NAME THE INTENDED PROJECT → PICK SKILL → SMALLEST SLICE
 - مقاصة جو وBankJourneyDemo: لا تدرج خط 4.0
 
 المصدر: `_kit/scripts/inject-smart-factory.ps1`  
-المقارنة: `C:\Factories\قبل دمج الملف الثلاثي وبعده - مقارنة.md`
+المقارنة: `/tmp/rctc-synthetic/factories/*قبل دمج الملف الثلاثي وبعده - مقارنة.md`
 
 ## 6) بعد المهمة
 
@@ -90,4 +91,4 @@ python "%USERPROFILE%\.cursor\portfolio\scripts\scan_projects.py"
 ## 7) GitHub لهذه المهارة
 
 المستودع العام المقصود: `projectsConnector` تحت حساب `kazoya`.  
-ثبّت نسخة في `~/.cursor/skills/projects-connector` وفي `C:\rctc-skill\projectsConnector`.
+ثبّت نسخة في `~/.cursor/skills/projects-connector` وفي `.\projectsConnector`.

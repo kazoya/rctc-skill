@@ -7,7 +7,7 @@ Lessons sealed 2026-09-04 on Windows 10, Chrome/152, YesWeHack Dojo create-repor
 | Surface | Cookie jar | Typical failure |
 |---|---|---|
 | Visible window the operator screenshots | **Live session** | Agents talk to a different surface and conclude "logged out" |
-| `C:\ArabBank\chrome-cdp-profile` with `--remote-debugging-port=9222` | Whatever profile that user-data-dir holds | May *be* the live jar (it was, for Dojo) while MCP tabs are not |
+| `/tmp/rctc-synthetic/ArabBank/chrome-cdp-profile` with `--remote-debugging-port=9222` | Whatever profile that user-data-dir holds | May *be* the live jar (it was, for Dojo) while MCP tabs are not |
 | Claude-in-Chrome MCP tab group | Extension-controlled tabs | New `navigate` to the same URL hits `/auth/login` even when a sibling tab in the same OS Chrome is logged in |
 | Playwright persistent profile / Cursor IDE Chromium | Fresh or IDE profile | Login wall; MCP often `provider did not re-register` |
 

@@ -20,13 +20,13 @@ python "%USERPROFILE%\.cursor\portfolio\scripts\scan_projects.py"
 في `project-overrides.yaml`:
 
 ```yaml
-c-muqasa:
+c-example-marketplace:
   priority: 2
   revenue: "yes"
 
-c-muqasa-jo:
+c-example-marketplace-marketing:
   role: backup
-  canonicalId: c-muqasa
+  canonicalId: c-example-marketplace
   lifecycle: dormant
 ```
 
@@ -43,7 +43,7 @@ c-muqasa-jo:
 ```xml
 <project
   id="c-apcasystems"
-  path="C:\apcasystems"
+  path="/tmp/rctc-synthetic/apcasystems"
   active="true"
   lifecycle="active"
   priority="1"
@@ -81,6 +81,6 @@ c-muqasa-jo:
 
 ```
 priority=1 revenue=yes: AIPRO, apcasystems
-priority=2: muqasa-jo, rctc-skill
+priority=2: example-marketplace-marketing, rctc-skill
 dormant: old-demo, xampp tests
 ```

@@ -14,7 +14,7 @@
 1. **Scan runs locally** — reads Cursor `workspaceStorage` on your machine only.
 2. **No telemetry** — no phone-home in v1.
 3. **You choose** what to paste into Cursor chat (dashboard copy button).
-4. **Example XML** in repo uses fake paths (`C:\dev\...`).
+4. **Example XML** in repo uses fake paths (`/tmp/rctc-synthetic/dev/...`).
 
 ## If you fork for GitHub stars
 

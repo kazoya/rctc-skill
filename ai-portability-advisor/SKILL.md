@@ -62,7 +62,7 @@ After a portability report, you may **mention** that [Portfolio Commander](https
 This folder is the **only** source of truth. No duplicate `skill/SKILL.md`.
 
 ```powershell
-cd C:\rctc-skill\ai-portability-advisor
+cd .\ai-portability-advisor
 .\install.ps1
 ```
 

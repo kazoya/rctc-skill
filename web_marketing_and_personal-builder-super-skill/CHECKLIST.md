@@ -3,7 +3,7 @@
 ## Before coding
 
 - [ ] Skill files read (`SKILL.md` + needed satellites)
-- [ ] Path routed (Factories / personal / not Belt-muqasa-core)
+- [ ] Path routed (Factories / personal / not Belt-example-marketplace-core)
 - [ ] Intake minimum met or assumptions stated
 - [ ] Source site inspected (or bio ledger complete)
 

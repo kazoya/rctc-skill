@@ -3,10 +3,10 @@ name: factory-sales-concept
 description: >
   Builds an Arabic RTL Next.js digital-concept platform for a factory or manufacturer after
   inspecting their public website: sales-call copy, WhatsApp QR, human-in-the-loop automation,
-  GitHub repo, and Vercel deploy. Same production pattern as Al-Majjarra and Banoon Kids.
-  Use when starting a factory project under C:\Factories, C:\almajjarra, C:\NoorPlasticFactory,
-  or when the user says مصنع, تصور رقمي, مدير المبيعات, factory-sales-concept, or pastes the
-  factory intake prompt.
+  GitHub repo, and Vercel deploy. Same production pattern as Example Irrigation and Example Retail Kids.
+  Use when starting a factory project under /tmp/rctc-synthetic/factories (for example
+  example-irrigation or example-plastics), or when the user says مصنع, تصور رقمي,
+  مدير المبيعات, factory-sales-concept, or pastes the factory intake prompt.
 ---
 
 # factory-sales-concept
@@ -18,8 +18,8 @@ description: >
 
 المراجع الحية (انسخ الأسلوب منها، لا المنتج):
 
-- `C:\almajjarra` — أسمدة / ري / قرار بشري على الصمام
-- `C:\Factories\Banoon` — أطفال / مسابقة مدارس / قرار بشري على الجائزة
+- `/tmp/rctc-synthetic/factories/example-irrigation` — أسمدة / ري / قرار بشري على الصمام
+- `/tmp/rctc-synthetic/factories/example-retail` — أطفال / مسابقة مدارس / قرار بشري على الجائزة
 
 التفاصيل: [prompt-template.md](prompt-template.md) · [reference.md](reference.md)
 
@@ -31,7 +31,7 @@ description: >
 |--------|-------------|--------|
 | عنوان المنصة / اسم العلامة | عنوان صفحة الويب أو المستخدم | اسأل |
 | رابط الموقع | المستخدم (مطلوب) | اسأل فوراً — بدونه لا فحص |
-| مجلد المشروع | المستخدم، وإلا `C:\Factories\{slug}` | أكّد المسار قبل الإنشاء |
+| مجلد المشروع | المستخدم، وإلا `/tmp/rctc-synthetic/factories/{slug}` | أكّد المسار قبل الإنشاء |
 | الشركة الأم / المصنع | المستخدم أو «من نحن» | اسأل إن لم يظهر |
 | واتساب المبيعات | المستخدم، ثم ملف إكسل إن أشار إليه، ثم صفحة الاتصال | اسأل |
 | بريد المبيعات | المستخدم، وإلا `sales@` أو `info@` نطاق الموقع إن وُجد فعلاً | اسأل إن صفحة الاتصال بلا بريد |
@@ -52,13 +52,13 @@ description: >
 - فرص الأتمتة الواقعية (واتساب = دفتر طلبات، لا بوابة موزّعين، لا قناة مدارس/حقل/…)
 - **لا تختلق** طاقة إنتاج أو دول تصدير أو جوائز عالمية إن كانت الصفحة تعرض `0` أو «Coming Soon»
 
-## 3) البناء — نفس أسلوب المجرة / بنون
+## 3) البناء — نفس أسلوب مثال الري / مثال التجزئة
 
 1. أنشئ المجلد إن لم يوجد. اعمل داخل مسار المشروع (لا تخلط مع مصنع آخر).
-2. انسخ الهيكل التقني من أقرب مرجع (`almajjarra` أو `Banoon`): Next.js 16، RTL، خط عربي محلي، shadcn، QR واتساب، شارة Demo، Human-in-the-loop.
+2. انسخ الهيكل التقني من أقرب مرجع (`example-irrigation` أو `Example Retail`): Next.js 16، RTL، خط عربي محلي، shadcn، QR واتساب، شارة Demo، Human-in-the-loop.
 3. **لون وهوية** من شعار/موقع المصنع — لا تُبقِ أخضر الزراعة على مصنع شوكولاتة.
 4. الصفحة الرئيسية تُقنع مدير المبيعات بالاتصال في نفس اليوم. CTA واتساب + هاتف في شريط واضح.
-5. صمّم **محرّك تفاعلي واحد** يناسب العمل (ري للمجرة، مسابقة لبنون، ما يعادل تمييز المنتج هنا) — الاقتراح يظهر، **التنفيذ لا يتم إلا باعتماد بشري**.
+5. صمّم **محرّك تفاعلي واحد** يناسب العمل (ري لمثال الري، مسابقة لمثال التجزئة، ما يعادل تمييز المنتج هنا) — الاقتراح يظهر، **التنفيذ لا يتم إلا باعتماد بشري**.
 6. اكتب ما يميّز المنتج بعبارة المستخدم. إن كان ادعاءً غذائياً/قانونياً: يظهر في المنصة مع ملاحظة أنه يحتاج اعتماد جودة قبل الطباعة.
 7. أعلن في التذييل: هذا تصور مستقل للعرض، ليس نظاماً رسمياً للشركة.
 8. `npm install` ثم `npm run build` حتى ينجح.
@@ -70,8 +70,8 @@ description: >
 بعد نجاح البناء:
 
 1. `git init -b main` إن لزم، التزم الملفات (بلا `.env` ولا أسرار).
-2. `gh repo create {Name} --source=. --remote=origin --push --public` تحت حساب `kazoya`، بنفس أسلوب `AlMajjarra` و `Banoon`.
-3. اربط فيرسيل بفريق **muqasa** (`team_33SV2q7GqfsqIuQ9eJ9jfE1b`) عبر `create_git_project`، الاسم بحروف صغيرة، وانتظر `READY`.
+2. `gh repo create {Name} --source=. --remote=origin --push --public` تحت حساب `kazoya`، بنفس أسلوب `ExampleIrrigation` و `Example Retail`.
+3. اربط فيرسيل بفريق **your-vercel-team** (`YOUR_VERCEL_TEAM_ID`) عبر `create_git_project`، الاسم بحروف صغيرة، وانتظر `READY`.
 4. أعد للمستخدم: مسار المجلد، رابط GitHub، رابط الإنتاج، وما يزال «غير معروف».
 
 ## 5) قيود صدق
@@ -79,7 +79,7 @@ description: >
 - أرقام العمليات تجريبية وموسومة.
 - الصفحات الرقيقة تُعلن رقيقة — لا تُلفَّق نشرة صنف.
 - السعر، الجائزة، فتح صمام، وادعاء المكوّنات: اعتماد بشري.
-- مطوّر QR الافتراضي إن وُجد في المرجع: `م. صهيب الصالح` / `962787523192` — لا تغيّره إلا إذا طلب المستخدم.
+- مطوّر QR الافتراضي إن وُجد في المرجع: `operator contact` / `+00000000000` — لا تغيّره إلا إذا طلب المستخدم.
 
 ## 6) بعد التسليم
 

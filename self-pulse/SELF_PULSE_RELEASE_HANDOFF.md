@@ -38,7 +38,7 @@
 
 | Item | Location |
 |---|---|
-| Listing pack | `C:\master\files\self-pulse-agensi-premium\docs\LISTING_PACK.md` |
+| Listing pack | `/tmp/rctc-synthetic/master/files\self-pulse-agensi-premium\docs\LISTING_PACK.md` |
 | ZIP | `...\self-pulse-release-artifacts\self-pulse-agensi-premium-0.1.0-private.zip` |
 | SHA-256 | `5b52cf87dd58318b393328dfe0061d92ad9036d044986e278e3de64dae135a11` |
 | Title / description / comparison / security / limits / support | In LISTING_PACK + sibling docs |

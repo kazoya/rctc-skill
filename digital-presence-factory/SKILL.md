@@ -7,8 +7,9 @@ description: >
   by composing existing RCTC skills (web-marketing builder, factory-sales-concept,
   safe-forward-execution, focused3, update-zip). Use when the user wants a
   portfolio, factory concept, company profile, product showcase, or delivery portal
-  without inventing a new god-skill. Proving grounds: C:\\Suhib-AI-Delivery-Portfolio,
-  factory-sales-concept refs, Project1/Master must stay first-class and unweakened.
+  without inventing a new god-skill. Proving grounds use synthetic paths only
+  (for example /tmp/rctc-synthetic/technical-delivery-portfolio); Project1/Master
+  gates must stay first-class and unweakened.
 ---
 
 # Digital Presence Factory (Concept Factory)
@@ -17,12 +18,12 @@ description: >
 
 ## What this is
 A **thin orchestrator + recipes**, not a giant skill.
-The value extracted from `factory-sales-concept` and Suhib AI Delivery Portfolio is the **method**:
+The value extracted from `factory-sales-concept` and technical delivery portfolio is the **method**:
 
 `discover → inspect → reason → design → build → verify → package → publish`
 
 ## Hard rules
-1. Project1 (`C:\\project1`) and Master (`C:\\master`) stay first-class proving grounds — do not weaken Dry Run / buyHalt / approval gates to demo RCTC.
+1. Project1 (`/tmp/rctc-synthetic/project1`) and Master (`/tmp/rctc-synthetic/master`) stay first-class proving grounds — do not weaken Dry Run / buyHalt / approval gates to demo RCTC.
 2. Never invent numbers, clients, certificates, or live URLs.
 3. Prefer **Reuse → Compose → Extend → Generate New** (skill-factory only after composition fails).
 4. Dogfood: any new sub-skill goes Draft → Validate → Review → Test → Package → **Owner approval** → Publish. Never Generate → auto-trust → auto-publish.
@@ -33,7 +34,7 @@ Accept any of: person name, company URL, GitHub profile, factory URL, project fo
 
 Then choose a recipe from `digital-presence-factory/recipes/`:
 - `personal-engineering-portfolio`
-- `technical-delivery-portfolio` (Suhib AI Delivery DNA)
+- `technical-delivery-portfolio` (technical delivery DNA)
 - `factory-sales-concept`
 - `company-marketing-site`
 - `product-showcase`

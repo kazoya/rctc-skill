@@ -1,5 +1,5 @@
 ---
-name: ethical-bugbounty-training
+name: bug-bounty
 description: >
   Teach authorized vulnerability research methodology, safe lab practice, scope discipline,
   evidence collection, and responsible disclosure. Defensive education only — not an exploitation

@@ -13,6 +13,7 @@ One entry per capability. Edit that path. Other installations are host copies, v
 - `belt-apca-smarthelp-cx` → `portfolio-commander/skills/belt-apca-smarthelp-cx/SKILL.md`
 - `belt-gateway-php` → `portfolio-commander/skills/belt-gateway-php/SKILL.md`
 - `bitter-truth-delivery-audit` → `bitter-truth-delivery-audit/SKILL.md`
+- `bug-bounty` → `tracks/bug-bounty/SKILL.md`
 - `chatgpt-bridge-lane` → `chatgpt-bridge-lane/SKILL.md`
 - `client-auto-reply` → `client-auto-reply/SKILL.md`
 - `consistent-character-video` → `packs/programmer-essentials-20/consistent-character-video/SKILL.md`
@@ -25,7 +26,6 @@ One entry per capability. Edit that path. Other installations are host copies, v
 - `docker-compose-dev` → `packs/programmer-essentials-20/docker-compose-dev/SKILL.md`
 - `dogfood-tool-router` → `dogfood-tool-router/SKILL.md`
 - `ecc-harness` → `ecc-harness/SKILL.md`
-- `ethical-bugbounty-training` → `tracks/bug-bounty/SKILL.md`
 - `evidence-before-claim` → `evidence-before-claim/SKILL.md`
 - `factory-sales-concept` → `factory-sales-concept/SKILL.md`
 - `flutter-dart-app` → `portfolio-commander/skills/flutter-dart-app/SKILL.md`
@@ -40,8 +40,8 @@ One entry per capability. Edit that path. Other installations are host copies, v
 - `lawful-web-research-fetch` → `packs/oss-free-stack-2026-11/lawful-web-research-fetch/SKILL.md`
 - `local-ssml-voice-cost-optimizer` → `local-ssml-voice-cost-optimizer/SKILL.md`
 - `logged-in-browser` → `logged-in-browser/SKILL.md`
+- `marketplace-maintenance` → `portfolio-commander/skills/marketplace-maintenance/SKILL.md`
 - `master-brain` → `master-brain/skills/master-brain/SKILL.md`
-- `muqasa-maintenance` → `portfolio-commander/skills/muqasa-maintenance/SKILL.md`
 - `observability-starter` → `packs/programmer-essentials-20/observability-starter/SKILL.md`
 - `ollama-local-gate` → `packs/oss-free-stack-2026-11/ollama-local-gate/SKILL.md`
 - `open-design-assistant` → `packs/oss-free-stack-2026-11/open-design-assistant/SKILL.md`
@@ -52,7 +52,7 @@ One entry per capability. Edit that path. Other installations are host copies, v
 - `portfolio-skills-router` → `portfolio-commander/skills/portfolio-skills-router/SKILL.md`
 - `pr-review-surgeon` → `packs/programmer-essentials-20/pr-review-surgeon/SKILL.md`
 - `prize-hunt-skill-fit` → `prize-hunt-skill-fit/SKILL.md`
-- `projects-connector` → `projectsConnector/SKILL.md`
+- `projectsconnector` → `projectsConnector/SKILL.md`
 - `public-apis-catalog` → `packs/oss-free-stack-2026-11/public-apis-catalog/SKILL.md`
 - `rctc-method` → `SKILL.md`
 - `refactor-characterization` → `packs/programmer-essentials-20/refactor-characterization/SKILL.md`
