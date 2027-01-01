@@ -68,14 +68,17 @@ function runDeskWorkflow(input) {
   let persistence = { persisted: false, reference: null, duplicate: false };
   if (input.storeDir && input.tenantId) {
     const opened = openStore(input.storeDir);
-    const submitted = submitCase(opened.data, {
+    // Never replace an existing store that could not be read with an empty one.
+    const submitted = opened.persisted ? submitCase(opened.data, {
       tenantId: input.tenantId,
       actorTenant: input.actorTenant || input.tenantId,
       raw: input.raw,
       reference: input.reference,
       assessment
-    });
-    if (submitted.ok === false) {
+    }) : null;
+    if (!submitted) {
+      persistence = { persisted: false, reference: null, code: opened.code || 'PERSISTENCE_UNAVAILABLE' };
+    } else if (submitted.ok === false) {
       persistence = { persisted: false, code: submitted.code };
     } else {
       const saved = saveStore(input.storeDir, submitted.data);
