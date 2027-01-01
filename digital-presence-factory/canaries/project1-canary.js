@@ -8,10 +8,11 @@ const fs = require('fs');
 const { planOnly, runStage } = require('../lib/engine');
 const { gitSnap } = require('../lib/ledger-v2');
 
-const RCTC = process.env.RCTC_ROOT || 'C:/rctc-skill';
+const os = require('os');
+const RCTC = process.env.RCTC_ROOT || path.resolve(__dirname, '../..');
 const DPF = path.join(RCTC, 'digital-presence-factory');
-const P1 = process.env.PROJECT1_ROOT || 'C:/project1';
-const OUT = process.env.CANARY_OUT || path.join(process.env.AGENT_TOOLS || 'C:/Users/pscx9/agent-tools', 'project1-canary-out');
+const P1 = process.env.PROJECT1_ROOT || path.join(os.tmpdir(), 'rctc-synthetic-project1');
+const OUT = process.env.CANARY_OUT || path.join(process.env.AGENT_TOOLS || os.tmpdir(), 'rctc-project1-canary-out');
 
 fs.mkdirSync(OUT, { recursive: true });
 const before = gitSnap(P1);

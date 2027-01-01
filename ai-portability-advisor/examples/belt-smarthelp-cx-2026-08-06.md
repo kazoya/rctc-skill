@@ -1,7 +1,7 @@
 # تقييم قابلية النقل — APCA SmartHelp CX (Belt)
 
 **التاريخ:** 2026-08-06  
-**النطاق:** `C:\Belt\flutter_sms_gateway` + `C:\Belt\APCA-SmartHelp` (+ إشارة إلى `pipecat` كـ P2 مؤجل)  
+**النطاق:** `/tmp/rctc-synthetic/belt/flutter_sms_gateway` + `/tmp/rctc-synthetic/belt/APCA-SmartHelp` (+ إشارة إلى `pipecat` كـ P2 مؤجل)  
 **JSON:** `belt-smarthelp-cx-2026-08-06.json` (نفس المجلد)
 
 ---

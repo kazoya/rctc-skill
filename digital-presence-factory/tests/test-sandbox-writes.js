@@ -15,20 +15,20 @@ const manifest = {
     secrets: false,
   },
 };
-const auth = authorizeManifest(manifest, 'build', { source: 'C:/tmp/proj', outDir: 'C:/tmp/out' });
+const auth = authorizeManifest(manifest, 'build', { source: '/tmp/rctc-synthetic/tmp/proj', outDir: '/tmp/rctc-synthetic/tmp/out' });
 assert.strictEqual(auth.ok, true);
 
-const good = enforceWrites(auth.declared, [path.join('C:/tmp/proj', 'README.md')]);
+const good = enforceWrites(auth.declared, [path.join('/tmp/rctc-synthetic/tmp/proj', 'README.md')]);
 assert.strictEqual(good.ok, true);
 
-const bad = enforceWrites(auth.declared, [path.join('C:/tmp/proj', 'secret.env')]);
+const bad = enforceWrites(auth.declared, [path.join('/tmp/rctc-synthetic/tmp/proj', 'secret.env')]);
 assert.strictEqual(bad.ok, false);
 assert.strictEqual(bad.action, 'STOP');
 
 const secrets = authorizeManifest(
   { permissions: { ...manifest.permissions, secrets: true } },
   'build',
-  { source: 'C:/tmp/proj' }
+  { source: '/tmp/rctc-synthetic/tmp/proj' }
 );
 assert.strictEqual(secrets.ok, false);
 console.log('PASS test-sandbox-writes');

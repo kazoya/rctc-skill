@@ -8,8 +8,8 @@ from reportlab.lib.units import mm
 from reportlab.platypus import Image, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
 
-OUTPUT = Path(r"C:\Belt\embeddings\pdf\ITB_Public_Company_Profile_2026-07-22.pdf")
-LOGO = Path(r"C:\Belt\embeddings\img\image001.png")
+OUTPUT = Path(r"/tmp/rctc-synthetic/belt/embeddings/pdf\ITB_Public_Company_Profile_2026-07-22.pdf")
+LOGO = Path(r"/tmp/rctc-synthetic/belt\embeddings\img\image001.png")
 
 
 def footer(canvas, document):

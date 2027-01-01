@@ -20,7 +20,7 @@ description: >
 READ BRAIN  →  DO THE WORK  →  LOG PROGRESS  →  RECORD CONCLUSIONS  →  ATTRIBUTE SUGGESTIONS
 ```
 
-1. **قبل أي عمل على مشروع:** `get_project(id)` (MCP) أو `mb show <id>` أو اقرأ `BRAIN.md` في مجلده. لا تبدأ من الصفر أبداً.
+1. **قبل أي عمل على مشروع:** `get_project(id)` (MCP) أو `mb show <id>` أو اقرأ `./BRAIN.md` في مجلده. لا تبدأ من الصفر أبداً.
 2. **بعد أي تقدّم ملموس:** `add_journal_entry` / `mb log <id> --title … --type progress|milestone|decision|blocker --progress <0-100> --model <opus|sonnet|fable|haiku>`.
 3. **النتائج والقرارات والعوائق** → `add_brain_item` (sections: done · findings · current · next · improvements · decisions · blockers · constraints).
 4. **مقترحات التحسين** → `add_suggestion(id, text, by=<your model>)` — **انسبها لنفسك دائماً**.
@@ -28,7 +28,7 @@ READ BRAIN  →  DO THE WORK  →  LOG PROGRESS  →  RECORD CONCLUSIONS  →  A
 6. **أداة خارجية جديدة** → `request_tool(tool, reason)` وانتظر موافقة المالك على اللوحة. لا تثبيت صامت.
 7. **مهام المالك** → `list_requests(status=pending)` ثم `update_request(id, in_progress|done, result)`.
 8. **درس/مهارة/أداة جديدة** → `add_learning(kind=learned|skills|tools|capabilities, …)`.
-9. **لا تعدّل `BRAIN.md` يدوياً** — يُولَّد من `brain.json` + `journal/`.
+9. **لا تعدّل `./BRAIN.md` يدوياً** — يُولَّد من `brain.json` + `journal/`.
 
 ## أدوات MCP (19) / MCP tools
 

@@ -7,7 +7,7 @@ alwaysApply: true
 
 Always treat `logged-in-browser` as a complementary skill.
 
-Canonical: `C:\rctc-skill\logged-in-browser\SKILL.md`
+Canonical: `.\logged-in-browser\SKILL.md`
 
 If the user task uses a browser, Chrome, form, login, session, Playwright, CDP, Claude in Chrome, YesWeHack, Intigriti, or HackerOne: **read that skill first** and drive the visible logged-in window (same cookie jar). Do not open a second Playwright/MCP profile and call it the same session.
 

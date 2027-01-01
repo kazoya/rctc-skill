@@ -30,7 +30,7 @@ See `packages/catalog.json` (machine-readable) and below (human).
 
 ### 3. `portfolio-ops` — إدارة عدة مشاريع بعقل واحد
 **Chain:** `portfolio-commander` → `master-brain` → `start-skill` → `update-zip-skill`  
-**Also link:** local `C:\\master` when present
+**Also link:** local `/tmp/rctc-synthetic/master` when present
 
 ### 4. `ship-marketing-site` — موقع تسويقي بأقل تدخل
 **Chain:** `web_marketing_and_personal-builder-super-skill` → `safe-forward-execution` → optional `factory-sales-concept`

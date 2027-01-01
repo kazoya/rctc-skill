@@ -9,7 +9,7 @@
 | 1 | واتساب + SmartHelp + Belt + AIPRO |
 | 2 | دور ناطق + مواقع APCA |
 | 3 | Bug Bounty (4–6 س/أسبوع) |
-| 4 | Muqasa صيانة فقط |
+| 4 | Example Marketplace صيانة فقط |
 | 5 | ERP بدون دفعة = لا |
 | 6 | ARC جانبي |
 

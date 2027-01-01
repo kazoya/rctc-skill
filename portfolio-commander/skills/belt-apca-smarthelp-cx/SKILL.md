@@ -2,7 +2,7 @@
 name: belt-apca-smarthelp-cx
 description: >
   P1 APCA SmartHelp CX — Arabic WhatsApp agent, RAG (FastAPI), booking, handoff roadmap.
-  Use for C:\Belt\APCA-SmartHelp, embeddings, /api/ask, pytest, and 90-day GTM constraints.
+  Use for /tmp/rctc-synthetic/belt/APCA-SmartHelp, embeddings, /api/ask, pytest, and 90-day GTM constraints.
 paths:
   - "APCA-SmartHelp/**"
   - "**/APCA-SmartHelp/**"

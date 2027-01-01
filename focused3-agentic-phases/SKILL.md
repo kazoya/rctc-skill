@@ -5,7 +5,7 @@ description: >
   with specialized builders, expert supervision, independent verification, and hard
   evidence. Use when implementing, reviewing, or sequencing production work; when the
   user says focused3AgenticPhases, agentic cell, THINK EXECUTE PROVE, or NextScaffold;
-  and for OmniAgent / C:\airealpro\chatbase engineering. Do not use for copy edits,
+  and for OmniAgent-style chat-agent workspaces. Do not use for copy edits,
   status questions, or dumping large unscoped code.
 ---
 

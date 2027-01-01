@@ -1,8 +1,8 @@
 # rctc-skill — rctc-skill
 
-هذا المجلد مشروع مسجَّل في منصة **Master Brain** (C:\master-brain). اقرأ `BRAIN.md` أولاً قبل أي عمل — هو العقل الهندسي للمشروع (المنجز، النتائج، الجاري، التالي، التحسينات، المقترحات).
+هذا المجلد مشروع مسجَّل في منصة **Master Brain** (/tmp/rctc-synthetic/master-brain). اقرأ `BRAIN.md` أولاً قبل أي عمل — هو العقل الهندسي للمشروع (المنجز، النتائج، الجاري، التالي، التحسينات، المقترحات).
 
-This folder is a project registered in the **Master Brain** platform (C:\master-brain). Read `BRAIN.md` first — it is the project's engineering mind.
+This folder is a project registered in the **Master Brain** platform (/tmp/rctc-synthetic/master-brain). Read `BRAIN.md` first — it is the project's engineering mind.
 
 ## قواعد العمل / Working rules
 
@@ -16,6 +16,6 @@ This folder is a project registered in the **Master Brain** platform (C:\master-
 ## CLI
 
 ```
-node "C:\master-brain\bin\mb.js" show rctc-skill
-node "C:\master-brain\bin\mb.js" context rctc-skill
+node "/tmp/rctc-synthetic/master-brain\bin\mb.js" show rctc-skill
+node "/tmp/rctc-synthetic/master-brain\bin\mb.js" context rctc-skill
 ```

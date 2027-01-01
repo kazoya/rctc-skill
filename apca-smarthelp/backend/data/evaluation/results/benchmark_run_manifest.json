@@ -1,7 +1,7 @@
 {
   "started_at_utc": "2026-07-24T16:03:54.316359+00:00",
   "finished_at_utc": "2026-07-24T16:03:58.101298+00:00",
-  "python_executable": "C:\\Belt\\APCA-SmartHelp\\.venv\\Scripts\\python.exe",
+  "python_executable": "/tmp/rctc-synthetic/belt/APCA-SmartHelp\\.venv\\Scripts\\python.exe",
   "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
   "platform": "Windows-11-10.0.26200-SP0",
   "container": false,
@@ -79,7 +79,7 @@
   "jobs": [
     {
       "command": [
-        "C:\\Belt\\APCA-SmartHelp\\.venv\\Scripts\\python.exe",
+        "/tmp/rctc-synthetic/belt/APCA-SmartHelp\\.venv\\Scripts\\python.exe",
         "-m",
         "backend.app.evaluation.conversation_benchmark",
         "--acceptance"
@@ -91,7 +91,7 @@
     },
     {
       "command": [
-        "C:\\Belt\\APCA-SmartHelp\\.venv\\Scripts\\python.exe",
+        "/tmp/rctc-synthetic/belt/APCA-SmartHelp\\.venv\\Scripts\\python.exe",
         "-m",
         "backend.app.evaluation.conversation_benchmark",
         "--split",
@@ -99,12 +99,12 @@
       ],
       "exit_code": 0,
       "elapsed_seconds": 0.382,
-      "stdout": "{\n  \"split\": \"development\",\n  \"question_count\": 200,\n  \"intent_accuracy\": 0.755,\n  \"greeting_question_count\": 30,\n  \"greeting_accuracy\": 0.9,\n  \"latency_scope\": \"router_only_no_retrieval_no_llm\",\n  \"router_p50_ms\": 0.38,\n  \"router_p95_ms\": 1.06\n}\nFailures: C:\\Belt\\APCA-SmartHelp\\backend\\data\\evaluation\\results\\failure_analysis_development.csv\n",
+      "stdout": "{\n  \"split\": \"development\",\n  \"question_count\": 200,\n  \"intent_accuracy\": 0.755,\n  \"greeting_question_count\": 30,\n  \"greeting_accuracy\": 0.9,\n  \"latency_scope\": \"router_only_no_retrieval_no_llm\",\n  \"router_p50_ms\": 0.38,\n  \"router_p95_ms\": 1.06\n}\nFailures: /tmp/rctc-synthetic/belt/APCA-SmartHelp\\backend\\data\\evaluation\\results\\failure_analysis_development.csv\n",
       "stderr": ""
     },
     {
       "command": [
-        "C:\\Belt\\APCA-SmartHelp\\.venv\\Scripts\\python.exe",
+        "/tmp/rctc-synthetic/belt/APCA-SmartHelp\\.venv\\Scripts\\python.exe",
         "-m",
         "backend.app.evaluation.conversation_benchmark",
         "--split",
@@ -112,7 +112,7 @@
       ],
       "exit_code": 0,
       "elapsed_seconds": 0.552,
-      "stdout": "{\n  \"split\": \"holdout\",\n  \"question_count\": 50,\n  \"intent_accuracy\": 1.0,\n  \"greeting_question_count\": 0,\n  \"greeting_accuracy\": null,\n  \"latency_scope\": \"router_only_no_retrieval_no_llm\",\n  \"router_p50_ms\": 0.36,\n  \"router_p95_ms\": 0.41\n}\nFailures: C:\\Belt\\APCA-SmartHelp\\backend\\data\\evaluation\\results\\failure_analysis_holdout.csv\n",
+      "stdout": "{\n  \"split\": \"holdout\",\n  \"question_count\": 50,\n  \"intent_accuracy\": 1.0,\n  \"greeting_question_count\": 0,\n  \"greeting_accuracy\": null,\n  \"latency_scope\": \"router_only_no_retrieval_no_llm\",\n  \"router_p50_ms\": 0.36,\n  \"router_p95_ms\": 0.41\n}\nFailures: /tmp/rctc-synthetic/belt/APCA-SmartHelp\\backend\\data\\evaluation\\results\\failure_analysis_holdout.csv\n",
       "stderr": ""
     }
   ],

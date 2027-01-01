@@ -65,7 +65,7 @@
         "start-skill/SKILL.md",
         "update-zip-skill/SKILL.md"
       ],
-      "local_bridge": "C:\\\\master"
+      "local_bridge": "/tmp/rctc-synthetic/master"
     },
     {
       "id": "ship-marketing-site",

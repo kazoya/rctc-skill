@@ -1,6 +1,6 @@
 <!-- rctc-suite-pointer -->
 
-> Packaged in [kazoya/rctc-skill](https://github.com/kazoya/rctc-skill) as `apca-smarthelp/`. Canonical Belt tree: `C:\\Belt\\APCA-SmartHelp`.
+> Packaged in [kazoya/rctc-skill](https://github.com/kazoya/rctc-skill) as `apca-smarthelp/`. Canonical Belt tree: `/tmp/rctc-synthetic/belt/APCA-SmartHelp`.
 
 # APCA SmartHelp
 
@@ -36,7 +36,7 @@ Related topics follow the JavaHelp pattern seen in `BStime_en`: siblings, childr
 ## Setup
 
 ```powershell
-cd C:\Belt\APCA-SmartHelp
+cd /tmp/rctc-synthetic/belt/APCA-SmartHelp
 .\scripts\setup.ps1
 ```
 
@@ -52,10 +52,10 @@ First embedding run downloads the Sentence Transformers model configured in
 
 ## Update embeddings from the content folders
 
-Place books in `C:\Belt\embeddings\pdf` or `C:\Belt\embeddings\epub`, then run:
+Place books in `/tmp/rctc-synthetic/belt/embeddings/pdf` or `/tmp/rctc-synthetic/belt\embeddings\epub`, then run:
 
 ```powershell
-cd C:\Belt\APCA-SmartHelp
+cd /tmp/rctc-synthetic/belt/APCA-SmartHelp
 .\scripts\update-embeddings.ps1
 ```
 
@@ -64,14 +64,14 @@ cd C:\Belt\APCA-SmartHelp
 لأسئلة منتج الحضور (إنشاء موظف، Personal data tab، …) داخل **نفس** فهرس SmartHelp:
 
 ```powershell
-cd C:\Belt\APCA-SmartHelp
+cd /tmp/rctc-synthetic/belt/APCA-SmartHelp
 .\.venv\Scripts\python.exe scripts\import_bstime_javahelp.py
 ```
 
 اختياري: بحث HTML سريع من PHP (`ProjectBrainService`) عبر:
 
 ```env
-PROJECT_HELP_ROOT=C:\Belt\jar\BStime_en\Documents
+PROJECT_HELP_ROOT=/tmp/rctc-synthetic/belt\jar\BStime_en\Documents
 ```
 
 في `flutter_sms_gateway\backend\.env` — المسار الرئيسي للإجابات الموثقة يبقى SmartHelp بعد الاستيراد أعلاه.

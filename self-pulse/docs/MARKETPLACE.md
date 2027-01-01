@@ -11,7 +11,7 @@
 ## Packaging checklist (remaining gates)
 
 1. Owner review of free skill PR / commit on `feat/self-pulse-skill`.
-2. Confirm premium tree stays outside MIT (`C:\master\files\self-pulse-agensi-premium`).
+2. Confirm premium tree stays outside MIT (`/tmp/rctc-synthetic/master/files\self-pulse-agensi-premium`).
 3. Agensi security questionnaire + screenshots (not done).
 4. Pricing approval before any paid listing.
 5. No customer PII in demos.

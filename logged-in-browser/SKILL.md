@@ -12,7 +12,7 @@ description: >
 
 # logged-in-browser — التحكم في المتصفح المسجّل
 
-**Canonical:** `C:\rctc-skill\logged-in-browser\`  
+**Canonical:** `.\logged-in-browser\`  
 **Invoke:** `/logged-in-browser`  
 **Proven:** 2026-09-04 Windows Chrome/152 + YesWeHack create-report (suhib tab)
 
@@ -34,7 +34,7 @@ Do not close a Chrome that holds an in-memory form just to add CDP flags.
 ## Diagnose before filling
 
 ```powershell
-python C:\rctc-skill\logged-in-browser\scripts\diagnose_cdp.py
+python .\logged-in-browser\scripts\diagnose_cdp.py
 ```
 
 | Symptom | Meaning | Next |

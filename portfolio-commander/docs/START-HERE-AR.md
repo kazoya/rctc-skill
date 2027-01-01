@@ -26,7 +26,7 @@ start "$env:USERPROFILE\.cursor\portfolio\dashboard\index.html"
 افتح **محلياً فقط**:
 
 ```
-C:\Users\<you>\.cursor\portfolio\projects-registry.xml
+/tmp/rctc-synthetic/Users/<you>\.cursor\portfolio\projects-registry.xml
 ```
 
 عدّل على كل `<project>`:

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Import all PDFs from C:\\Belt\\embeddings\\pdf with OCR enabled."""
+"""Import all PDFs from /tmp/rctc-synthetic/belt/embeddings/pdf with OCR enabled."""
 from __future__ import annotations
 
 import sys

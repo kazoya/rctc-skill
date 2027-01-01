@@ -62,7 +62,7 @@ Portfolio Commander — طلب مشروع
 في XML، على عنصر `<project>`:
 
 ```xml
-<project id="..." path="C:\rctc-skill" active="true" lifecycle="active">
+<project id="..." path="." active="true" lifecycle="active">
 ```
 
 - `lifecycle="dormant"` — سكون (لا تطوير من الوكيل)

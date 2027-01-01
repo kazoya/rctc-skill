@@ -11,10 +11,10 @@ c-atalkingqms:
   revenue: "yes"
   displayName: "P2 · Smart Branch / دور ناطق"
 
-c-muqasa:
+c-example-marketplace:
   priority: 4
   revenue: "no"
-  displayName: "P4 · Muqasa — صيانة فقط"
+  displayName: "P4 · Example Marketplace — صيانة فقط"
 
 c-arc_solver_web:
   priority: 6

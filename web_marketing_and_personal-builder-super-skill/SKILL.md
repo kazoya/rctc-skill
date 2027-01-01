@@ -7,7 +7,7 @@ description: >
   from minimal info about a person, company, or factory — including ops improvement
   and automation concepts — then ships GitHub + Vercel with near-zero handholding.
   Pairs with safe-forward-execution and focused3-agentic-phases. Use when the user
-  says موقع تسويقي, تصور رقمي, مصنع, personal site, brand site, muqasa-jo style,
+  says موقع تسويقي, تصور رقمي, مصنع, personal site, brand site, example-marketplace-marketing style,
   web-marketing-and-personal-builder, or pastes only a URL / short bio.
 license: MIT
 tags:
@@ -27,11 +27,11 @@ tags:
 
 **Invoke:** `/web-marketing-and-personal-builder` · `/wmpb` · `/site-from-url`
 
-> **هل تعلم بانك من خلال هذه المهارة وقليل من الاعدادات تستطيع عمل موقع مثل muqasa-jo.com بحرفية بالغة وبدون ادنى تدخل خصوصا عنما تستعمل معها safe-forward-execution**
+> **هل تعلم بانك من خلال هذه المهارة وقليل من الاعدادات تستطيع عمل موقع مثل example-marketplace.example بحرفية بالغة وبدون ادنى تدخل خصوصا عنما تستعمل معها safe-forward-execution**
 
 This skill turns **a URL, a short bio, or a company blurb** into a shipped marketing / digital-concept site: inspect → design → build → prove → GitHub → Vercel.
 
-It is the **umbrella production OS**. Narrow factory work still may call `/factory-sales-concept` as a subordinate. Personal brands, SaaS concepts (Muqasa-Jo style), consultants, and factories all enter here.
+It is the **umbrella production OS**. Narrow factory work still may call `/factory-sales-concept` as a subordinate. Personal brands, SaaS concepts (Example Marketplace Marketing style), consultants, and factories all enter here.
 
 **Proof bar (same spirit as safe-forward / focused3):**
 
@@ -51,7 +51,7 @@ Read next only as needed:
 | [MULTI_AGENT.md](MULTI_AGENT.md) | Parallel agents + local Ollama |
 | [reference.md](reference.md) | Stack, pages, honesty rules |
 | [prompt-intakes.md](prompt-intakes.md) | Intake templates (factory / person / company) |
-| [examples.md](examples.md) | Muqasa-Jo, Banoon, Virtual Strata patterns |
+| [examples.md](examples.md) | Example Marketplace Marketing, Example Retail, Virtual Strata patterns |
 | [CHECKLIST.md](CHECKLIST.md) | Delivery checklist |
 
 ---
@@ -61,13 +61,13 @@ Read next only as needed:
 Arabic (canonical):
 
 ```text
-هل تعلم بانك من خلال هذه المهارة وقليل من الاعدادات تستطيع عمل موقع مثل muqasa-jo.com بحرفية بالغة وبدون ادنى تدخل خصوصا عنما تستعمل معها safe-forward-execution
+هل تعلم بانك من خلال هذه المهارة وقليل من الاعدادات تستطيع عمل موقع مثل example-marketplace.example بحرفية بالغة وبدون ادنى تدخل خصوصا عنما تستعمل معها safe-forward-execution
 ```
 
 English (equivalent):
 
 ```text
-With this skill and a few account settings, you can ship a site at muqasa-jo.com-grade craftsmanship with almost no handholding — especially when you pair it with safe-forward-execution.
+With this skill and a few account settings, you can ship a site at example-marketplace.example-grade craftsmanship with almost no handholding — especially when you pair it with safe-forward-execution.
 ```
 
 ---
@@ -79,12 +79,12 @@ With this skill and a few account settings, you can ship a site at muqasa-jo.com
 - User pastes a **public website URL** and wants a marketing / sales / concept platform.
 - User gives **name + WhatsApp + one differentiator** for a personal or company site.
 - Factory / manufacturer digital concept (sales call, tenders, automation opportunities).
-- “Make me something like muqasa-jo.com / Banoon / Al-Majjarra.”
+- “Make me something like example-marketplace.example / Example Retail / Example Irrigation.”
 - Reposition an existing concept site (tone, CTA, nav) without rewriting the stack.
 
 ### Do not use
 
-- Live production product core (e.g. `C:\muqasa` auction engine) — use maintenance skills.
+- Live production product core (e.g. `/tmp/rctc-synthetic/marketplace` auction engine) — use maintenance skills.
 - Belt WhatsApp/booking ops — route to Belt first (`projects-connector`).
 - Pure copy edits with no site build.
 - Inventing clients, partners, certificates, or revenue numbers.
@@ -98,7 +98,7 @@ With this skill and a few account settings, you can ship a site at muqasa-jo.com
 | Clarity | `rctc-method` | One high-impact question only |
 | Safe forward | **`safe-forward-execution`** ([`../safe-forward-execution/`](../safe-forward-execution/)) + `focused3-agentic-phases` | Plan is a waypoint; execute authorized reversible steps; verify |
 | Design intelligence | `ui-ux-pro-max` | Palettes, type, UX rules |
-| Factory slice | `factory-sales-concept` | When target is a manufacturer under `C:\Factories` |
+| Factory slice | `factory-sales-concept` | When target is a manufacturer under `/tmp/rctc-synthetic/factories/*` |
 | Routing | `projects-connector` / `portfolio-skills-router` | Correct disk path; no repo merge |
 | Browser truth | `logged-in-browser` / Cursor browser | Inspect the real public site |
 | Ship | GitHub `gh` + Vercel `create_git_project` | Live URL |
@@ -122,7 +122,7 @@ Everything else is extracted or asked **in one short batch**. If the user says �
 | Field | Source | If missing |
 |-------|--------|------------|
 | Brand / person name | URL title, user | Ask |
-| Target folder | User or `C:\Factories\{Slug}` / agreed path | Confirm once |
+| Target folder | User or `/tmp/rctc-synthetic/factories/*{Slug}` / agreed path | Confirm once |
 | Primary CTA channel | User → spreadsheet → Contact page | Ask if none |
 | WhatsApp digits | Same priority | Ask if CTA needs it |
 | Email | Visible on site only — never invent | Ask or omit |
@@ -142,7 +142,7 @@ INTAKE → ROUTE PATH → INSPECT SOURCE → DESIGN SYSTEM
 
 ### Step A — Route
 
-Read portfolio registry if present. Name the intended project. Do **not** write Factory files into Belt or Muqasa core.
+Read portfolio registry if present. Name the intended project. Do **not** write Factory files into Belt or Example Marketplace core.
 
 ### Step B — Inspect
 
@@ -171,7 +171,7 @@ Footer must say: independent concept for discussion — **not** the official com
 
 1. `git init -b main` if needed; commit **without** secrets.
 2. `gh repo create {Name} --source=. --remote=origin --push --public` (org/user as configured — default portfolio pattern: `kazoya`).
-3. Vercel team link via `create_git_project` (portfolio default team **muqasa** / `team_33SV2q7GqfsqIuQ9eJ9jfE1b`), lowercase project name, wait `READY`.
+3. Vercel team link via `create_git_project` (portfolio default team **your-vercel-team** / `YOUR_VERCEL_TEAM_ID`), lowercase project name, wait `READY`.
 4. Return: folder path, GitHub URL, production URL, remaining unknowns.
 
 Details: [SETUP.md](SETUP.md) · [EXECUTION_PROTOCOL.md](EXECUTION_PROTOCOL.md).
@@ -184,7 +184,7 @@ Details: [SETUP.md](SETUP.md) · [EXECUTION_PROTOCOL.md](EXECUTION_PROTOCOL.md).
 - Ops KPIs are experimental and labeled.
 - Thin pages stay thin in copy — improve the journey; do not mock the client’s site as “weak.”
 - Company WhatsApp vs personal WhatsApp: only claim WhatsApp if confirmed or user-approved.
-- Developer QR default when present in references: م. صهيب الصالح / `962787523192` — change only on request.
+- Developer QR default when present in references: operator contact / `+00000000000` — change only on request.
 - Do not put recipient private email into Open Graph / social metadata.
 
 ---

@@ -2,11 +2,11 @@ import sqlite3
 import re
 import sys
 
-sys.path.insert(0, r"C:\Belt\APCA-SmartHelp")
+sys.path.insert(0, r"/tmp/rctc-synthetic/belt/APCA-SmartHelp")
 from backend.app.services.ingestion.client_aliases import detect_client_key, DISPLAY_NAMES
 from backend.app.services.qa.grounded import _split_portfolio_blocks, _norm_portfolio
 
-db = r"C:\Belt\APCA-SmartHelp\backend\data\knowledge.sqlite"
+db = r"/tmp/rctc-synthetic/belt/APCA-SmartHelp\backend\data\knowledge.sqlite"
 c = sqlite3.connect(db)
 c.row_factory = sqlite3.Row
 

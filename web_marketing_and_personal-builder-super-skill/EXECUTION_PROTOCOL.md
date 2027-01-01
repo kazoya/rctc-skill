@@ -18,7 +18,7 @@ INTAKE → ROUTE → INSPECT → CONTRACT → BUILD → PROVE → SHIP → HAND 
 
 - Absolute folder chosen and confirmed (or user said proceed)
 - Not writing into dormant / backup / wrong product core
-- Reference stack chosen (e.g. Banoon / Al-Majjarra / Muqasa-Jo marketing)
+- Reference stack chosen (e.g. Example Retail / Example Irrigation / Example Marketplace Marketing marketing)
 
 ## GATE 2 — Source inspected
 

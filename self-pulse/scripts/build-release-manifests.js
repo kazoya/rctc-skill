@@ -11,8 +11,8 @@ const { execSync } = require('node:child_process');
 const os = require('node:os');
 
 const FREE_ROOT = path.resolve(__dirname, '..');
-const PREM_ROOT = path.resolve('C:/master/files/self-pulse-agensi-premium');
-const ARTIFACTS = path.resolve('C:/master/files/self-pulse-release-artifacts');
+const PREM_ROOT = path.resolve('/tmp/rctc-synthetic/master/files/self-pulse-agensi-premium');
+const ARTIFACTS = path.resolve('/tmp/rctc-synthetic/master/files/self-pulse-release-artifacts');
 
 function walk(dir, base = dir) {
   const out = [];

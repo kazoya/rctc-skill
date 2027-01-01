@@ -5,7 +5,7 @@ We added a **reusable capability** (Digital Presence Factory recipes + DNA), not
 
 ## Project1 / Master
 - Pre: Project1 `pnpm typecheck` green; commit `7288ea1` ahead 2; buyHalt/Dry Run not touched
-- Master path present (`C:\\master`)
+- Master path present (`/tmp/rctc-synthetic/master`)
 - Post: Project1 typecheck re-run after RCTC-only changes
 
 ## Implemented

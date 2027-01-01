@@ -31,7 +31,7 @@ The Autonomous Loop proceeds uninterrupted **UNLESS** one of the following gates
 | Gate Type | Condition | System Action |
 |---|---|---|
 | **Human Decision Gate** | Real-money expenditure, production token generation, destructive delete, external submission confirmation for confidential data. | Pause, formulate structured choice via `AskQuestion` or concise prompt, await response. |
-| **Material Blocker Gate** | Daily submission quota exhausted on all tracks, tunnel down and cannot reconnect, invalid credentials. | Log blocker state in `PORTFOLIO_STATUS.md`, switch to background offline simulation/training. |
+| **Material Blocker Gate** | Daily submission quota exhausted on all tracks, tunnel down and cannot reconnect, invalid credentials. | Log blocker state in `./PORTFOLIO_STATUS.md`, switch to background offline simulation/training. |
 | **Mission Objective Gate** | Target benchmark reached (e.g., capture flag `INTIGRITI{...}`, rank #1 / target score achieved). | Record proof, generate completion report, ask for next target. |
 
 ---
@@ -80,7 +80,7 @@ CI enforces rigor inside speed:
 - Every autonomous iteration MUST respect:
   $$\text{DONE} = \text{IMPLEMENTATION} \times \text{TEST} \times \text{VERIFICATION} \times \text{EVIDENCE}$$
 - No untested code is pushed to competitions.
-- Every score update or canary hit updates the authoritative truth file (`TASK_CONTRACT_HUNTING.md` / `PORTFOLIO_STATUS.md`).
+- Every score update or canary hit updates the authoritative truth file (`./TASK_CONTRACT_HUNTING.md` / `./PORTFOLIO_STATUS.md`).
 
 ---
 

@@ -1,9 +1,9 @@
 # SELF-PULSE — Product Readiness Report
 
 **Date:** 2026-10-22  
-**Free skill:** `C:\rctc-skill\self-pulse\` (branch `feat/self-pulse-skill`)  
-**Premium private:** `C:\master\files\self-pulse-agensi-premium\` (outside MIT)  
-**Scientific reference:** `C:\master\files\project-self` — conclusions **not modified**
+**Free skill:** `.\self-pulse\` (branch `feat/self-pulse-skill`)  
+**Premium private:** `/tmp/rctc-synthetic/master/files\self-pulse-agensi-premium\` (outside MIT)  
+**Scientific reference:** `/tmp/rctc-synthetic/master/files\project-self` — conclusions **not modified**
 
 ---
 

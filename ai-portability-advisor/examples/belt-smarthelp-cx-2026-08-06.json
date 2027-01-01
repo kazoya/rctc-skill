@@ -348,77 +348,77 @@
       "id": "ev-sh-readme",
       "status": "VERIFIED",
       "statement": "APCA-SmartHelp uses SQLite FTS5, FAISS, Ollama optional, .apcahelp export, API :8787",
-      "source": "C:\\Belt\\APCA-SmartHelp\\README.md",
+      "source": "/tmp/rctc-synthetic/belt/APCA-SmartHelp\\README.md",
       "layer": "data_knowledge"
     },
     {
       "id": "ev-belt-client",
       "status": "VERIFIED",
       "statement": "PHP BeltKnowledgeClient calls /api/ask and /api/search on BELT_API_URL default 8787",
-      "source": "C:\\Belt\\flutter_sms_gateway\\backend\\src\\BeltKnowledgeClient.php",
+      "source": "/tmp/rctc-synthetic/belt/flutter_sms_gateway\\backend\\src\\BeltKnowledgeClient.php",
       "layer": "inference_serving"
     },
     {
       "id": "ev-worker",
       "status": "VERIFIED",
       "statement": "Worker uses MySQL GET_LOCK FIFO, next_attempt_at, stale processing recovery 5 minutes",
-      "source": "C:\\Belt\\flutter_sms_gateway\\backend\\src\\Worker.php",
+      "source": "/tmp/rctc-synthetic/belt/flutter_sms_gateway\\backend\\src\\Worker.php",
       "layer": "orchestration_execution"
     },
     {
       "id": "ev-idempotency",
       "status": "VERIFIED",
       "statement": "InboundIdempotency used in WebhookService",
-      "source": "C:\\Belt\\flutter_sms_gateway\\backend\\src\\WebhookService.php",
+      "source": "/tmp/rctc-synthetic/belt/flutter_sms_gateway\\backend\\src\\WebhookService.php",
       "layer": "orchestration_execution"
     },
     {
       "id": "ev-gateway-overview",
       "status": "VERIFIED",
       "statement": "Overview lists FIFO, embeddings search, booking path, production Cloud API and Redis/DLQ as future",
-      "source": "C:\\Belt\\flutter_sms_gateway\\PROJECT_OVERVIEW_AR.md",
+      "source": "/tmp/rctc-synthetic/belt/flutter_sms_gateway\\PROJECT_OVERVIEW_AR.md",
       "layer": "applications_retrieval_agents"
     },
     {
       "id": "ev-overview-prod",
       "status": "VERIFIED",
       "statement": "Production section recommends WhatsApp Cloud API and Redis/RabbitMQ DLQ",
-      "source": "C:\\Belt\\flutter_sms_gateway\\PROJECT_OVERVIEW_AR.md",
+      "source": "/tmp/rctc-synthetic/belt/flutter_sms_gateway\\PROJECT_OVERVIEW_AR.md",
       "layer": "orchestration_execution"
     },
     {
       "id": "ev-belt-conv",
       "status": "VERIFIED",
       "statement": "BeltConversationService references ollama_universal, openai_grounded, openai_universal explanation types",
-      "source": "C:\\Belt\\flutter_sms_gateway\\backend\\src\\BeltConversationService.php",
+      "source": "/tmp/rctc-synthetic/belt/flutter_sms_gateway\\backend\\src\\BeltConversationService.php",
       "layer": "models"
     },
     {
       "id": "ev-prompt-handoff",
       "status": "VERIFIED",
       "statement": "PromptBuilder includes human_handoff intent",
-      "source": "C:\\Belt\\flutter_sms_gateway\\backend\\src\\PromptBuilder.php",
+      "source": "/tmp/rctc-synthetic/belt/flutter_sms_gateway\\backend\\src\\PromptBuilder.php",
       "layer": "applications_retrieval_agents"
     },
     {
       "id": "ev-help-html",
       "status": "VERIFIED",
       "statement": "HelpKnowledgeService searches HTML under PROJECT_HELP_ROOT not SmartHelp API",
-      "source": "C:\\Belt\\flutter_sms_gateway\\backend\\src\\HelpKnowledgeService.php",
+      "source": "/tmp/rctc-synthetic/belt/flutter_sms_gateway\\backend\\src\\HelpKnowledgeService.php",
       "layer": "applications_retrieval_agents"
     },
     {
       "id": "ev-learned-qa",
       "status": "VERIFIED",
       "statement": "LearnedQaService documents WhatsApp-taught Q&A to SmartHelp learned_qa.json",
-      "source": "C:\\Belt\\flutter_sms_gateway\\backend\\src\\LearnedQaService.php",
+      "source": "/tmp/rctc-synthetic/belt/flutter_sms_gateway\\backend\\src\\LearnedQaService.php",
       "layer": "training_adaptation_evaluation"
     },
     {
       "id": "ev-overview-roadmap",
       "status": "VERIFIED",
       "statement": "Roadmap lists voice STT/TTS and human transfer as next phase",
-      "source": "C:\\Belt\\flutter_sms_gateway\\PROJECT_OVERVIEW_AR.md",
+      "source": "/tmp/rctc-synthetic/belt/flutter_sms_gateway\\PROJECT_OVERVIEW_AR.md",
       "layer": "applications_retrieval_agents"
     }
   ],

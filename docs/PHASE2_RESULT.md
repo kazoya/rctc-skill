@@ -12,7 +12,7 @@
 
 ## How to verify
 ```bat
-cd /d C:\rctc-skill
+cd /d .
 node skill-factory/scripts/build-registry.js
 node skill-factory/tests/smoke.js
 ```
@@ -23,4 +23,4 @@ node skill-factory/tests/smoke.js
 - Fake growth tactics (intentionally never)
 
 ## Return note
-Cloud Agents usage was exhausted; implementation applied on local `C:\\rctc-skill` then pushed if authorized.
+Cloud Agents usage was exhausted; implementation applied on local `.` then pushed if authorized.

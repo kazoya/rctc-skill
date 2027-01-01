@@ -3,7 +3,7 @@
 ## Generate fixtures
 
 ```powershell
-cd C:\rctc-skill\ai-portability-advisor
+cd .\ai-portability-advisor
 python tests\generate_fixtures.py
 ```
 

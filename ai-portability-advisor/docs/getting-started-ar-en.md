@@ -7,7 +7,7 @@
 ## Use in Cursor
 
 ```powershell
-cd C:\rctc-skill\ai-portability-advisor
+cd .\ai-portability-advisor
 .\install.ps1
 ```
 

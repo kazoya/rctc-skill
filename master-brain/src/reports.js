@@ -411,10 +411,10 @@ function saveReport(store, data, format) {
 }
 function findBrowser() {
   const candidates = process.platform === 'win32' ? [
-    'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
-    'C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe',
-    'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
-    'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
+    '/tmp/rctc-synthetic/Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
+    '/tmp/rctc-synthetic/Program Files\\Microsoft\\Edge\\Application\\msedge.exe',
+    '/tmp/rctc-synthetic/Program Files\\Google\\Chrome\\Application\\chrome.exe',
+    '/tmp/rctc-synthetic/Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
     path.join(process.env.LOCALAPPDATA || '', 'Google\\Chrome\\Application\\chrome.exe'),
   ] : ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser', '/opt/pw-browsers/chromium', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge'];
   if (process.env.MB_BROWSER) candidates.unshift(process.env.MB_BROWSER);

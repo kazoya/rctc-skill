@@ -10,7 +10,7 @@
 |-------------|--------|
 | حساب **GitHub** + `gh` مصادَق (`gh auth login`) | إنشاء المستودع والدفع |
 | حساب **Vercel** مربوط بنفس GitHub | نشر تلقائي عند كل push |
-| فريق Vercel (في محفظة صهيب: **muqasa**) | عزل المشاريع عن الحساب الشخصي Hobby إن لزم |
+| فريق Vercel (في محفظة صهيب: **your-vercel-team**) | عزل المشاريع عن الحساب الشخصي Hobby إن لزم |
 | **Cursor** مع Agent Skills من هذا الريبو | تحميل المهارة تلقائياً أو عبر `/` |
 | (اختياري) إضافة Vercel MCP في Cursor | `create_git_project` / مراقبة READY |
 | (اختياري) `ui-ux-pro-max` | ذكاء تصميم |
@@ -38,11 +38,11 @@ git clone https://github.com/kazoya/rctc-skill.git
 
 ```powershell
 Copy-Item -Recurse `
-  "C:\rctc-skill\web_marketing_and_personal-builder-super-skill" `
+  ".\web_marketing_and_personal-builder-super-skill" `
   "$env:USERPROFILE\.cursor\skills\web-marketing-and-personal-builder-super-skill"
 ```
 
-أو أبقِ الاختصار داخل `C:\rctc-skill\.cursor\skills\` عند فتح ريبو `rctc-skill`.
+أو أبقِ الاختصار داخل `.\.cursor\skills\` عند فتح ريبو `rctc-skill`.
 
 ### ب) الاستدعاء
 
@@ -69,7 +69,7 @@ gh auth login
 
 - لا ترفع `.env` أو مفاتيح.
 - لا ترفع سجلات المحفظة الحقيقية (`projects-registry.xml`, `briefs/`).
-- المستودع العام باسم واضح (PascalCase شائع في المحفظة: `Banoon`, `VStrata`).
+- المستودع العام باسم واضح (PascalCase شائع في المحفظة: `Example Retail`, `VStrata`).
 
 أمر الإنشاء النموذجي بعد نجاح `npm run build`:
 
@@ -83,7 +83,7 @@ gh repo create {Name} --source=. --remote=origin --push --public
 
 1. سجّل في [vercel.com](https://vercel.com) وادخل بحساب GitHub.
 2. اقبل صلاحيات الوصول للمستودعات (أو للمنظمة).
-3. أنشئ / انضم لفريق العمل (مثال المحفظة: slug `muqasa`).
+3. أنشئ / انضم لفريق العمل (مثال المحفظة: slug `your-vercel-team`).
 4. لا تنشر يدوياً بالسحب والإفلات إذا وُجد ريبو — اربط Git.
 
 ### عبر MCP (مفضّل للوكلاء)
@@ -93,7 +93,7 @@ gh repo create {Name} --source=. --remote=origin --push --public
 | Parameter | Example |
 |-----------|---------|
 | `repo` | `kazoya/VStrata` |
-| `teamId` | `team_33SV2q7GqfsqIuQ9eJ9jfE1b` أو slug `muqasa` |
+| `teamId` | `YOUR_VERCEL_TEAM_ID` أو slug `your-vercel-team` |
 | `provider` | `github` |
 | `projectName` | `vstrata` (lowercase) |
 | `deploy` | `true` |
