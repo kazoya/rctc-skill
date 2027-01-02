@@ -186,6 +186,8 @@ A portable instruction file. Agents load it when the description matches the tas
 **Do I need every skill in the table?**
 No. Install the one that matches the job.
 
+**Is `master-brain/` the live Master Brain platform?** No — [`master-brain/`](master-brain/VERSION) is a 1.0.0 snapshot; the live platform was 1.3.0 on 2026-10-06.
+
 ## License
 
 [MIT License](LICENSE) for this repository. Copyright (c) [Suhaib Asrawi (@kazoya)](https://github.com/kazoya).

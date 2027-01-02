@@ -2,7 +2,7 @@
 /**
  * Repository self-validation — npm run validate:repo
  *
- * Gates A–G (see sprint). Gate C is HEURISTIC:
+ * Gates A–H (see sprint). Gate C is HEURISTIC:
  * - Hard-fail only on markdown relative links [text](rel) that resolve to a missing
  *   sibling/file (skill-dir relative, then repo-root).
  * - Backtick paths are reported as warnings (soft) unless they are a bare sibling
@@ -307,6 +307,56 @@ function main() {
       }
     }
     if (!allowed) errors.push({ gate: 'F', code: 'unexpected_tracked_generated', path: p });
+  }
+
+  // H — mark the bundled master-brain copy as a snapshot whenever it is present.
+  if (tracked.some((p) => p.startsWith('master-brain/'))) {
+    const versionPath = 'master-brain/VERSION';
+    let text = null;
+    try {
+      if (trackedSet.has(versionPath)) text = fs.readFileSync(path.join(ROOT, versionPath), 'utf8');
+    } catch {
+      // Report an unreadable marker as missing below.
+    }
+    let pkg = null;
+    try {
+      pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'master-brain', 'package.json'), 'utf8'));
+    } catch {
+      // Report missing or invalid package metadata below.
+    }
+    if (typeof pkg?.description !== 'string' || !pkg.description.startsWith('SNAPSHOT —')) {
+      errors.push({
+        gate: 'H',
+        code: 'master_brain_missing_snapshot_description',
+        path: 'master-brain/package.json',
+        note: 'master-brain/package.json description must start with "SNAPSHOT —".',
+      });
+    }
+    if (text === null) {
+      errors.push({ gate: 'H', code: 'missing_master_brain_version', path: versionPath });
+    } else {
+      const version = '(?:0|[1-9][0-9]*)[.](?:0|[1-9][0-9]*)[.](?:0|[1-9][0-9]*)';
+      const re = new RegExp('^(' + version + ')-snapshot [(]live: ' + version + ' as of ([0-9]{4}-[0-9]{2}-[0-9]{2})[)]$');
+      const line = text.replace(/[\r]?\n$/, '');
+      const m = line.match(re);
+      const date = m ? new Date(m[2] + 'T00:00:00Z') : null;
+      const validDate = date && !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === m[2];
+      if (!m || !validDate) {
+        errors.push({
+          gate: 'H',
+          code: 'invalid_master_brain_version',
+          path: versionPath,
+          note: 'Expected one line: <version>-snapshot (live: <version> as of YYYY-MM-DD).',
+        });
+      } else if (m[1] !== pkg?.version) {
+        errors.push({
+          gate: 'H',
+          code: 'master_brain_version_mismatch',
+          path: versionPath,
+          referenced: 'master-brain/package.json',
+        });
+      }
+    }
   }
 
   const summary = {

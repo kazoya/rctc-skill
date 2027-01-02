@@ -235,6 +235,45 @@ function case8_clean() {
   expectPass('8b registry:check', chk);
 }
 
+function case9_master_brain_version() {
+  const dir = initRepo('09-master-brain-version');
+  const versionFile = path.join(dir, 'master-brain', 'VERSION');
+  const packageFile = path.join(dir, 'master-brain', 'package.json');
+  const marker = '1.0.0-snapshot (live: 1.3.0 as of 2026-10-06)';
+  const valid = marker + '\n';
+  const pkg = { name: 'master-brain', version: '1.0.0', description: 'SNAPSHOT — synthetic fixture' };
+  write(path.join(dir, 'registry', 'canonical.json'), JSON.stringify({ schema: 'rctc.canonical-registry.v1', capabilities: [] }));
+  write(packageFile, JSON.stringify(pkg));
+  write(versionFile, valid);
+  const validate = () => {
+    git(dir, 'add -A');
+    return runNode(dir, path.join(dir, 'scripts', 'validate-repo.js'));
+  };
+  expectPass('9 valid master-brain snapshot marker', validate());
+  write(versionFile, marker + '\r\n');
+  expectPass('9a valid CRLF master-brain snapshot marker', validate());
+
+  const invalid = [
+    ['9b not marked as snapshot', '1.0.0'],
+    ['9c multiple lines', valid + 'extra'],
+    ['9d invalid date', '1.0.0-snapshot (live: 1.3.0 as of 2026-02-30)'],
+    ['9e empty file', ''],
+    ['9f extra trailing newline', valid],
+  ];
+  for (const [label, content] of invalid) {
+    write(versionFile, content + '\n');
+    expectFail(label, validate(), 'invalid_master_brain_version');
+  }
+  write(versionFile, valid.replace('1.0.0', '1.1.0'));
+  expectFail('9g version differs from package.json', validate(), 'master_brain_version_mismatch');
+  write(versionFile, valid);
+  write(packageFile, JSON.stringify({ ...pkg, description: 'Master Brain platform' }));
+  expectFail('9h package description omits snapshot marker', validate(), 'master_brain_missing_snapshot_description');
+  write(packageFile, JSON.stringify(pkg));
+  fs.rmSync(versionFile);
+  expectFail('9i missing master-brain VERSION', validate(), 'missing_master_brain_version');
+}
+
 function main() {
   rmrf(TMP_ROOT);
   fs.mkdirSync(TMP_ROOT, { recursive: true });
@@ -247,6 +286,7 @@ function main() {
     case6_slug_mismatch,
     case7_unexpected_generated,
     case8_clean,
+    case9_master_brain_version,
   ];
   let failed = 0;
   for (const fn of cases) {
